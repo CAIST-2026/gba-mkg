@@ -15,7 +15,7 @@
 
 - Root: `/Users/syx/Desktop/scientific data/GBA-MKG_submission_prep/round4_1_revision/RELEASE_FINAL`
 - Branch: `main`
-- HEAD: `d38e3055430b2482cfad87f91b161bfa6fd4e2ba`
+- HEAD: `8055223f92e711f1baf9d17ab21c8bf707b65dd4`
 - Remote: `https://github.com/CAIST-2026/gba-mkg.git`
 - Meaningful working-tree changes (excluding .DS_Store): none
 
@@ -26,19 +26,19 @@
 - Visibility: **private**
 - Unauthenticated repository probe: HTTP 404
 - Default branch: `main`
-- Current commit: `d38e3055430b2482cfad87f91b161bfa6fd4e2ba`
-- Commit message: Add single-reviewer human review audit to final release
+- Current commit: `8055223f92e711f1baf9d17ab21c8bf707b65dd4`
+- Commit message: Mark v1.0.0 release notes as created
 - Audited historical commit `d38e3055430b2482cfad87f91b161bfa6fd4e2ba`: accessible=True, API HTTP 200
-- Tags: none
-- Releases: none
+- Tags: ['v1.0.0']
+- Releases: [{'tag_name': 'v1.0.0', 'name': 'GBA-MKG v1.0.0 — source-traceable multilingual knowledge graph', 'draft': False, 'prerelease': False, 'published_at': '2026-12-07T12:23:41Z'}]
 
 ## File classification
 
 | Category | Files |
 |---|---:|
 | Data | 36 |
-| Code | 23 |
-| Documentation | 29 |
+| Code | 26 |
+| Documentation | 37 |
 | Validation and Reproducibility Evidence | 4 |
 | Other | 0 |
 
@@ -61,8 +61,8 @@
 
 ## Local release vs remote
 
-- Local files including manifests: 92
-- Remote blobs: 92
+- Local files including manifests: 103
+- Remote blobs: 103
 - Local-only: none
 - Remote-only: none
 
@@ -108,9 +108,12 @@ docs/DATA_AVAILABILITY.md
 docs/DATA_DICTIONARY.md
 docs/LICENSE_NOTICE.md
 docs/PROJECT_OVERVIEW_FOR_CODEX.md
+docs/Proposed_Release_Notes_v1.0.0.md
 docs/REVIEWER_ACCESS.md
+docs/Zenodo_Deposition_Checklist.md
 docs/annotation_guidelines_v2.md
 docs/model_c_coordinate_priority_policy.md
+docs/proposed_release_manifest_v1.0.0.csv
 environment/requirements.lock.txt
 figures/Figure_1_Final.pdf
 figures/Figure_1_Final.png
@@ -121,11 +124,11 @@ figures/Figure_2_Final.svg
 figures/Figure_3_Final.pdf
 figures/Figure_3_Final.png
 figures/Figure_3_Final.svg
-manuscript/Scientific_Data_Round4_1_Final_Manuscript.docx
-manuscript/Scientific_Data_Round4_1_Final_Manuscript.formatted.html
-manuscript/Scientific_Data_Round4_1_Final_Manuscript.pdf
-manuscript/Scientific_Data_Round4_1_Final_Manuscript.preview.html
-manuscript/Scientific_Data_Round4_1_Final_Manuscript.tex
+manuscript/Scientific_Data_Round4_4_Final_Manuscript.docx
+manuscript/Scientific_Data_Round4_4_Final_Manuscript.formatted.html
+manuscript/Scientific_Data_Round4_4_Final_Manuscript.pdf
+manuscript/Scientific_Data_Round4_4_Final_Manuscript.preview.html
+manuscript/Scientific_Data_Round4_4_Final_Manuscript.tex
 ontology/gba_ontology_round2.ttl
 provenance/entity_provenance_index.csv
 provenance/entity_provenance_summary.json
@@ -145,6 +148,11 @@ reports/Round4_1_Annotation_Logic_Audit.md
 reports/Round4_1_Final_Cross_Consistency_Report.md
 reports/Round4_1_Rights_Consistency_Report.md
 reports/Round4_1_Source_Record_Reconciliation.md
+reports/Round4_4_Data_Integrity_and_Checksum_Reconciliation_Report.md
+reports/Round4_4_PDF_Layout_QA.md
+reports/Round4_4_Release_and_Accessibility_Report.md
+reports/Round4_4_Repository_Audit.md
+reports/Round4_4_Revision_Report.md
 rights/rights_clearance_20261206.csv
 rights/terms_evidence.json
 rights/terms_recheck_20261207.json
@@ -167,6 +175,9 @@ scripts/rebuild/verify_alignment.py
 scripts/rebuild/verify_rights.py
 scripts/reconcile_source_records.py
 scripts/rights_consistency.py
+scripts/round4_4/audit_github_repo.py
+scripts/round4_4/check_data_integrity.py
+scripts/round4_4/generate_docx_html.py
 scripts/round4_audit/audit_core.py
 scripts/round4_audit/audit_rdf.py
 scripts/round4_audit/generate_docx_html.py

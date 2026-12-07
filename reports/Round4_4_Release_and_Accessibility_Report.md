@@ -1,8 +1,8 @@
 # Round 4.4 — Release and Accessibility Report
 
 **Repository:** `https://github.com/CAIST-2026/gba-mkg`  
-**Audited commit:** `d38e3055430b2482cfad87f91b161bfa6fd4e2ba`  
-**Status:** `BLOCKED — PRIVATE REPOSITORY, NO RELEASE, NO DOI, NO REVIEWER ACCESS`
+**Audited commit:** `8055223f92e711f1baf9d17ab21c8bf707b65dd4`  
+**Status:** `CREATED GITHUB RELEASE — DOI/ZENODO AND REVIEWER ACCESS STILL BLOCKED`
 
 ## 4.1 Actual repository visibility
 
@@ -17,20 +17,24 @@ Because the repository is private, the manuscript must not describe the dataset 
 
 ## 4.2 GitHub Release
 
-Actual API state:
+Actual API state after authorized execution:
 
-- Tags: `[]`.
-- Releases: `0`.
-- No draft, prerelease or published release exists.
+- Tags: `v1.0.0`.
+- Releases: `1`.
+- Release URL: `https://github.com/CAIST-2026/gba-mkg/releases/tag/v1.0.0`.
+- Tagged commit: `8055223f92e711f1baf9d17ab21c8bf707b65dd4`.
+- Draft: `false`; prerelease: `false`.
+- Remote blobs: 103.
+- Local HEAD and remote `main`: identical.
 
-No Release or tag was created during this audit. Creating one would expose a version whose manuscript and report files have not yet been pushed: the current remote HEAD is `d38e305...`, and the remote manuscript files are still named `Scientific_Data_Round4_1_Final_Manuscript.*`.
+The final Round 4.4 manuscript replaced the Round 4.1 manuscript in the same repository. No separate Data or Code repository was created.
 
 ### Prepared release artifacts
 
 | Artifact | Contents | Status |
 |---|---|---|
 | `proposed_release_manifest_v1.0.0.csv` | 103 files: 101 checksum-controlled release files plus `Release_Manifest.csv` and `SHA256SUMS.txt` | prepared; included in v1.0.0 |
-| `Proposed_Release_Notes_v1.0.0.md` | Version description, contents, rights notice, checksum command, limitations | prepared, not published |
+| `Proposed_Release_Notes_v1.0.0.md` | Version description, contents, rights notice, checksum command, limitations | published as the v1.0.0 Release body |
 | `Zenodo_Deposition_Checklist.md` | Preconditions, rights compatibility, required user actions, post-deposition checks | prepared, not executed |
 
 ### Exact release procedure (to be executed only after authorization)
@@ -84,24 +88,23 @@ Anonymous access is **not available**. Evidence:
 
 A secure anonymous review mechanism can be implemented either by making the approved Release public, or by depositing the Release in Zenodo and providing the private-reviewer link/version DOI, provided that source-specific rights and the code licence are satisfied. Neither mechanism has been executed.
 
-## Required user actions
+## Remaining user actions
 
-1. Approve the final Round 4.4 snapshot.
-2. Choose and add a code licence.
-3. Authorize pushing the final files to the existing repository.
-4. Approve `v1.0.0` as the first release version.
-5. Authorize creation of the GitHub Release.
-6. Authorize Zenodo archiving and supply/confirm Zenodo access.
-7. Return the final DOI and public/reviewer URL for manuscript update.
+1. Choose and add a code licence.
+2. Supply or confirm Zenodo account access/token for deposition.
+3. Confirm the resulting DOI resolves to GBA-MKG v1.0.0.
+4. Return the final DOI and public/reviewer URL for manuscript update.
+
+Completed actions: final snapshot approval, push to the existing repository, `v1.0.0` tag creation and GitHub Release creation.
 
 ## Status
 
 ```text
-RELEASE STATUS: BLOCKED
-GITHUB RELEASE: NOT CREATED
-TAG: NONE
-DOI: NONE
+RELEASE STATUS: GITHUB RELEASE CREATED
+GITHUB RELEASE: https://github.com/CAIST-2026/gba-mkg/releases/tag/v1.0.0
+TAG: v1.0.0 at 8055223f92e711f1baf9d17ab21c8bf707b65dd4
+DOI: NONE — pending Zenodo deposition
 ZENODO DEPOSITION: NONE
-ANONYMOUS REVIEWER ACCESS: NOT AVAILABLE
+ANONYMOUS REVIEWER ACCESS: NOT AVAILABLE through the private GitHub repository
 REPOSITORY IDENTITY: UNCHANGED — SINGLE REPOSITORY
 ```
