@@ -1,8 +1,8 @@
 # Proposed GitHub Release Notes — GBA-MKG v1.0.0
 
-**Status: PROPOSED ONLY — NOT CREATED**
+**Status: CREATED — v1.0.0**
 
-This document prepares a versioned release for the single repository `CAIST-2026/gba-mkg`. No tag, GitHub Release, DOI or public reviewer link has been created by this audit.
+This document records the versioned release for the single repository `CAIST-2026/gba-mkg`. The tag and GitHub Release have been created; DOI and public/reviewer access remain pending Zenodo deposition.
 
 ## Version
 
