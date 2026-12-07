@@ -15,7 +15,7 @@ Generated: 2026-12-07T07:30:10.670102+00:00
 
 ## Important status
 
-This is a **release candidate for review**, not a claimed journal submission or public data deposit. Repository DOI, reviewer access link, author declarations, independent double human review of 76 pairs and raw-source end-to-end rebuild remain external blockers. No DOI, licence, repository URL or author statement has been fabricated.
+This is a **release candidate for review**, not a claimed journal submission or public data deposit. Repository DOI, reviewer access link, author declarations, independent double human review of 76 pairs and raw-source end-to-end rebuild remain external blockers. No DOI, licence, repository URL or author statement has been fabricated. The exported 76 single-reviewer answers are retained as an audit artifact in `data/` and `reports/Human_Review_Single_Reviewer_Audit.md`; they disagree with the released project labels on all 76 pairs and are not treated as dual-human annotation or as Gold Standard labels.
 
 ## Layout
 

@@ -42,6 +42,7 @@ The corrected Hong Kong DATA.GOV.HK family total is **19,216**, and the four fam
 - 76 project-selected labels are verbatim Model C v2 curation outputs; all 76 equal the Model C v2 decision.
 - Model C v2 distribution remains 73 `UNCERTAIN` and 3 `RELATED`, unchanged.
 - Recorded human decisions remain separate: 67 `MATCH`, 6 `NON_MATCH`, 3 `RELATED`; none was used as a project-selected label.
+- A later audit of the exported answer file confirms 76/76 disagreement with Model C v2 and 76/76 disagreement with the released project-selected labels. The export contains only `pair_id` and `human_decision`, so it is documented as single-reviewer evidence in `reports/Human_Review_Single_Reviewer_Audit.md` and `data/single_reviewer_human_review_audit.json`; no dual-human Kappa or Gold Standard claim is made.
 - The coordinate-priority policy is a narrative note. The deterministic build script copies Model C v2 decisions and contains no coordinate-distance calculation. The manuscript no longer presents the policy as executable or the 76 rows as human adjudication.
 - Connected-component planning artifacts remain train 145 / validation 57 / test 38 with zero entity leakage. The released 240-pair curation table carries no partition field, and no model training, tuning or evaluation was performed on those planning files.
 
