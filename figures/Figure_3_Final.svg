@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" width="1400" height="900">
+  <style>
+    .t{font-family:Arial,Helvetica,sans-serif;fill:#111827}
+    .h{font-size:30px;font-weight:700}
+    .b{font-size:24px;font-weight:700}
+    .s{font-size:20px}
+    .l{font-size:18px;fill:#374151}
+    .box{fill:#f8fafc;stroke:#334155;stroke-width:3;rx:18}
+    .blue{fill:#dbeafe;stroke:#1d4ed8;stroke-width:3;rx:16}
+    .green{fill:#dcfce7;stroke:#15803d;stroke-width:3;rx:16}
+    .orange{fill:#ffedd5;stroke:#c2410c;stroke-width:3;rx:16}
+    .arrow{fill:none;stroke:#475569;stroke-width:3;}
+  </style>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker></defs>
+  <text x="700" y="50" text-anchor="middle" class="t h">GBA-MKG multilingual RDF architecture (round 4)</text>
+
+  <rect x="470" y="90" width="460" height="110" class="box"/>
+  <text x="700" y="135" text-anchor="middle" class="t b">Canonical Entity Universe</text>
+  <text x="700" y="172" text-anchor="middle" class="t s">28,122 records · 57,439 language views</text>
+
+  <rect x="70" y="330" width="520" height="360" class="blue"/>
+  <text x="330" y="375" text-anchor="middle" class="t b">Language Views</text>
+  <text x="330" y="405" text-anchor="middle" class="t s">4 language-specific Turtle graphs · 1,031,033 triples</text>
+  <rect x="100" y="440" width="215" height="95" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="207" y="478" text-anchor="middle" class="t b">zh</text>
+  <text x="207" y="510" text-anchor="middle" class="t s">26,755 · 476,167</text>
+  <rect x="345" y="440" width="215" height="95" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="452" y="478" text-anchor="middle" class="t b">en</text>
+  <text x="452" y="510" text-anchor="middle" class="t s">26,866 · 481,280</text>
+  <rect x="100" y="565" width="215" height="95" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="207" y="603" text-anchor="middle" class="t b">pt</text>
+  <text x="207" y="635" text-anchor="middle" class="t s">2,119 · 36,710</text>
+  <rect x="345" y="565" width="215" height="95" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="452" y="603" text-anchor="middle" class="t b">yue slot</text>
+  <text x="452" y="635" text-anchor="middle" class="t s">1,699 · 36,876</text>
+
+  <rect x="810" y="330" width="520" height="160" class="orange"/>
+  <text x="1070" y="375" text-anchor="middle" class="t b">Alignment Graph</text>
+  <text x="1070" y="412" text-anchor="middle" class="t s">30,985 owl:sameAs · 207 skos:closeMatch</text>
+  <text x="1070" y="450" text-anchor="middle" class="t s">207 reified original exactMatch audit records</text>
+
+  <rect x="620" y="620" width="520" height="150" class="green"/>
+  <text x="880" y="665" text-anchor="middle" class="t b">PROV-O Graph</text>
+  <text x="880" y="703" text-anchor="middle" class="t s">28,122 source records · 966,813 triples</text>
+  <text x="880" y="740" text-anchor="middle" class="t s">Entity · Activity · Agent · wasDerivedFrom</text>
+
+  <path d="M560,200 C430,240 330,270 330,330" class="arrow" data-arrowhead="geometry"/>
+  <polygon points="330.0,330.0 325.0,319.0 335.0,319.0" fill="#475569" data-generated-arrowhead="1"/>
+  <text x="390" y="275" class="t l">language views (57,439)</text>
+
+  <path d="M840,200 C960,240 1040,270 1070,330" class="arrow" data-arrowhead="geometry"/>
+  <polygon points="1070.0,330.0 1060.6,322.4 1069.6,317.9" fill="#475569" data-generated-arrowhead="1"/>
+  <text x="930" y="275" class="t l">same-source identity + model links</text>
+
+  <path d="M700,200 C640,320 640,480 700,620" class="arrow" data-arrowhead="geometry"/>
+  <polygon points="700.0,620.0 691.1,611.9 700.3,607.9" fill="#475569" data-generated-arrowhead="1"/>
+  <text x="605" y="500" class="t l">prov:wasDerivedFrom</text>
+
+  <path d="M590,520 C680,520 730,470 810,420" class="arrow" data-arrowhead="geometry"/>
+  <polygon points="810.0,420.0 803.3,430.1 798.0,421.6" fill="#475569" data-generated-arrowhead="1"/>
+  <text x="625" y="545" class="t l">owl:sameAs / skos:closeMatch</text>
+
+  <text x="700" y="830" text-anchor="middle" class="t l">Counts computed from the released RDF graphs; yue is a source-assigned slot and is not linguistically validated.</text>
+</svg>

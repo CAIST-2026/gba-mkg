@@ -1,0 +1,115 @@
+{
+  "review_date": "2026-12-06",
+  "review_scope": "Official current terms for all 18 integrated sources in the v5 package.",
+  "legal_note": "Source-terms audit for release planning; not a legal opinion.",
+  "terms_pages": {
+    "HK_DATAGOV_TERMS": {
+      "url": "https://data.gov.hk/en/terms-and-conditions",
+      "status": 200,
+      "final_url": "https://data.gov.hk/en/terms-and-conditions",
+      "bytes": 39948,
+      "sha256_response": "c901a8f56c42a4cbcb2502c10d3623309529500e38f5d6c247aab68c6149dde0",
+      "text_sha256": "c901a8f56c42a4cbcb2502c10d3623309529500e38f5d6c247aab68c6149dde0",
+      "text_excerpt": "<!DOCTYPE html> <!--[if lte IE 9]><html class=\"no-js lte-ie9 lang-en\" lang=\"en\"><![endif]--> <!--[if gt IE 9]><!--> <html class=\"no-js lang-en\" lang=\"en\"> <!--<![endif]--> <head> <script src=\"/assets/constant.js?v=1\"></script> <meta charset=\"utf-8\"> <meta content=\"IE=edge\" http-equiv=X-UA-Compatible> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"> <meta name=\"description\" content=\"DATA.GOV.HK is coordinated by the Digital Policy Office with the participation of different government departments and public / private organisations to disseminate various types of open data for free re-use for both commercial and non-commercial purposes subject to the Terms and Conditions of Use as published on DATA.GOV.HK and related websites.\" /> <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/assets/shared/img/favicon/apple-touch-icon.png\"> <link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"/assets/shared/img/favicon/android-chrome-192x192.png\"> <link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/assets/shared/img/favicon/favicon-32x32.png\"> <link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/assets/shared/img/favicon/favicon-16x16.png\"> <link rel",
+      "error": ""
+    },
+    "HK_DATAGOV_FAQ": {
+      "url": "https://data.gov.hk/en/faq",
+      "status": 200,
+      "final_url": "https://data.gov.hk/en/faq",
+      "bytes": 38219,
+      "sha256_response": "db26a1ab5ff167f23720a595840e72b8412644cda18c94f56c0f5d710d21fdde",
+      "text_sha256": "db26a1ab5ff167f23720a595840e72b8412644cda18c94f56c0f5d710d21fdde",
+      "text_excerpt": "<!DOCTYPE html> <!--[if lte IE 9]><html class=\"no-js lte-ie9 lang-en\" lang=\"en\"><![endif]--> <!--[if gt IE 9]><!--> <html class=\"no-js lang-en\" lang=\"en\"> <!--<![endif]--> <head> <script src=\"/assets/constant.js?v=1\"></script> <meta charset=\"utf-8\"> <meta content=\"IE=edge\" http-equiv=X-UA-Compatible> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"> <meta name=\"description\" content=\"DATA.GOV.HK is coordinated by the Digital Policy Office with the participation of different government departments and public / private organisations to disseminate various types of open data for free re-use for both commercial and non-commercial purposes subject to the Terms and Conditions of Use as published on DATA.GOV.HK and related websites.\" /> <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/assets/shared/img/favicon/apple-touch-icon.png\"> <link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"/assets/shared/img/favicon/android-chrome-192x192.png\"> <link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/assets/shared/img/favicon/favicon-32x32.png\"> <link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/assets/shared/img/favicon/favicon-16x16.png\"> <link rel",
+      "error": ""
+    },
+    "HK_CSDI_TNC": {
+      "url": "https://portal.csdi.gov.hk/csdi-webpage/doc/TNC",
+      "status": 200,
+      "final_url": "https://portal.csdi.gov.hk/csdi-webpage/doc/TNC",
+      "bytes": 21273,
+      "sha256_response": "53594dd98d9fc2177b0f53db04d80eda999b3c0cfca318ba5ef92e123c6dae0a",
+      "text_sha256": "53594dd98d9fc2177b0f53db04d80eda999b3c0cfca318ba5ef92e123c6dae0a",
+      "text_excerpt": " <!-- Include Header --> <!DOCTYPE html> <html class=\"dj_webkit dj_chrome dj_contentbox\" lang=\"en\"> <head> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"> <title id=\"idPageTitle\">Terms and Conditions of Use</title> <meta name=\"keywords\" content=\"Common Spatial Data Infrastructure,CSDI,SDO,Spatial Data Office,Spatial Data,Annual Spatial Data Plans,空間數據共享平台,空間數據辦事處,香港空間數據,空間數據,年度空間數據計劃,空间数据共享平台,空间数据办事处,香港空间数据,空间数据,年度空间数据计划,Geospatial data,地理空间数据,地理空間數據,Open data,开放数据,開放數據,Government data,政府数据,政府數據,Information sharing,信息共享,信息共享,Smart city,智慧城市,智慧城市,Map-based digital infrastructure,基于地图的数字基础设施,基於地圖的數字基礎設施\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"> <meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no\"> <!-- Font Awesome --> <link rel=\"stylesheet\" href=\"/csdi-webpage/resources/icons/fontawesome-free-6.2.1-web/css/all.min.css\"> <link rel=\"shortcut icon\" type=\"image/x-icon\" href=\"https://static.csdi.gov.hk/csdi-webpage/resources/icons/favicon.ico\"> <link rel=\"stylesheet\" href=\"https://static.csdi.gov.hk/csdi-webpage/resources/css/bootstrap.css\"> <link rel=\"stylesheet\" href=\"https://static.csdi.gov.hk/csdi-webpag",
+      "error": ""
+    },
+    "MO_USECLAUSE": {
+      "url": "https://data.gov.mo/UseClause",
+      "status": 200,
+      "final_url": "https://data.gov.mo/UseClause",
+      "bytes": 4709,
+      "sha256_response": "2357d73e9723f0ad3e0087ed29fdfa159d9c53ca4c886474fc738b422c883ca7",
+      "text_sha256": "2357d73e9723f0ad3e0087ed29fdfa159d9c53ca4c886474fc738b422c883ca7",
+      "text_excerpt": "<!DOCTYPE html> <html lang=\"en\" class=\"dj_webkit dj_chrome dj_contentbox\"> <head> <link rel=\"icon\" href=\"/favicon.ico\" type=\"image/x-icon\"/> <link rel=\"shortcut icon\" href=\"/favicon.ico\" type=\"image/x-icon\"/> <meta name=\"keywords\" content=\"澳門政府數據開放平台,澳門數據開放平台,澳門政府公開數據，澳門開放平台\"> <meta name=\"description\" content=\"歡迎訪問澳門特別行政區政府數據開放平台\"> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <title>澳門特別行政區政府數據開放平台</title> <link rel=\"stylesheet\" href=\"index.css?v=1\"/> <!-- 以下為http調用地圖服務的方式--> <!-- <link rel=\"stylesheet\" href=\"http://webmap.gis.gov.mo/mapapi/css/mapapi.css\" type=\"text/css\"> <style type=\"text/css\"> @import \"http://webmap.gis.gov.mo/arcgis_js_api23/library/2.3/arcgis/js/dojo/dijit/themes/tundra/tundra.css\"; </style> <script type=\"text/javascript\">djConfig = { parseOnLoad:true }</script> <script type=\"text/javascript\" src=\"http://webmap.gis.gov.mo/arcgis_js_api23/library/2.3/arcgis/\"></script> <script> var pathToDwrServlet = \"http://webmap.gis.gov.mo/mapapi/dwr\"; // Path to dwr on foreign domain </script> <script type=\"text/JavaScript\" src=\"http://webmap.gis.gov.mo/mapapi/dwr/engine.js\"></script> <script type=\"text/JavaScript\" src=\"http://",
+      "error": ""
+    },
+    "WIKIDATA_COPYRIGHT": {
+      "url": "https://www.wikidata.org/wiki/Wikidata:Copyright",
+      "status": 200,
+      "final_url": "https://www.wikidata.org/wiki/Wikidata:Copyright",
+      "bytes": 103717,
+      "sha256_response": "3a411b6eba9746b64d1597d9d76984864274fe672325b135caf901f1d570c6db",
+      "text_sha256": "3a411b6eba9746b64d1597d9d76984864274fe672325b135caf901f1d570c6db",
+      "text_excerpt": "<!DOCTYPE html> <html class=\"client-nojs vector-feature-language-in-header-disabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-not-available skin-thumbsize-clientpref-standard skin-underline-clientpref-browser\" lang=\"en\" dir=\"ltr\"> <head> <meta charset=\"UTF-8\"> <title>Wikidata:Copyright - Wikidata</title> <script>(function(){var className=\"client-js vector-feature-language-in-header-disabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinn",
+      "error": ""
+    }
+  },
+  "macao_dataset_api": {
+    "MO_BAR": {
+      "api_url": "https://api.data.gov.mo/datadir/detail/b4fa6540-4295-4bf6-81d3-3377dd013fa1",
+      "dataset_id": "b4fa6540-4295-4bf6-81d3-3377dd013fa1",
+      "title": "酒吧資料☯酒吧资料☯Bares☯Bars",
+      "openType": 0,
+      "deptName": "旅遊局,旅游局,Direcção dos Serviços de Turismo,Macao Government Tourism Office",
+      "updateFrequency": ""
+    },
+    "MO_DSEC_CONTED": {
+      "api_url": "https://api.data.gov.mo/datadir/detail/fb85481e-eac3-4f71-923d-6c1684377a99",
+      "dataset_id": "fb85481e-eac3-4f71-923d-6c1684377a99",
+      "title": "私立教育機構(持續教育)名單☯私立教育机构(持续教育)名单☯Lista de Instituições Educativas Particulares (Educação Contínua)☯List of Private Educational Institutions (Continuing Education)",
+      "openType": 0,
+      "deptName": "教育及青年發展局,教育及青年发展局,Direcção dos Serviços de Educação e de Desenvolvimento da Juventude,Education and Youth Development Bureau",
+      "updateFrequency": ""
+    },
+    "MO_DSEC_HEALTHCTR": {
+      "api_url": "https://api.data.gov.mo/datadir/detail/0f48b275-0cb9-46ab-b3fc-e3249051b621",
+      "dataset_id": "0f48b275-0cb9-46ab-b3fc-e3249051b621",
+      "title": "社區醫療衛生 (衛生中心)按門診種類和衛生中心劃分的門診人次☯社区医疗卫生 (卫生中心)按门诊种类和卫生中心划分的门诊人次☯Número de consultas externas consoante o tipo de consultas e os centros de saúde, na área de cuidados de saúde comunitários (centros de saúde)☯社區醫療衛生 (衛生中心)按門診種類和衛生中心劃分的門診人次",
+      "openType": 0,
+      "deptName": "衛生局,卫生局,Serviços de Saúde,Health Bureau",
+      "updateFrequency": ""
+    },
+    "MO_DSEC_HEI": {
+      "api_url": "https://api.data.gov.mo/datadir/detail/a9ffbdd1-5d6e-4c64-9978-ba4a8a595d83",
+      "dataset_id": "a9ffbdd1-5d6e-4c64-9978-ba4a8a595d83",
+      "title": "澳門高等院校本地生註冊人數統計─按院校劃分☯澳门高等院校本地生注册人数统计─按院校划分☯Dados estatísticos do número de estudantes locais que se matriculam nas instituições do ensino superior de Macau (classificados por instituições do ensino superior)☯-",
+      "openType": 0,
+      "deptName": "教育及青年發展局,教育及青年发展局,Direcção dos Serviços de Educação e de Desenvolvimento da Juventude,Education and Youth Development Bureau",
+      "updateFrequency": ""
+    },
+    "MO_DSEC_NONSCH": {
+      "api_url": "https://api.data.gov.mo/datadir/detail/f0578833-7dd6-4ed5-b825-75e9c4f56012",
+      "dataset_id": "f0578833-7dd6-4ed5-b825-75e9c4f56012",
+      "title": "非高等教育學校清單☯非高等教育学校清单☯Lista das escolas do ensino não superior ☯-",
+      "openType": 0,
+      "deptName": "教育及青年發展局,教育及青年发展局,Direcção dos Serviços de Educação e de Desenvolvimento da Juventude,Education and Youth Development Bureau",
+      "updateFrequency": ""
+    },
+    "MO_HOTEL": {
+      "api_url": "https://api.data.gov.mo/datadir/detail/6dafc514-7fc6-4d4e-9468-8772ba1c3b44",
+      "dataset_id": "6dafc514-7fc6-4d4e-9468-8772ba1c3b44",
+      "title": "酒店/經濟型住宿場所/公寓式酒店資料☯酒店/经济型住宿场所/公寓式酒店资料☯Informações dos Hotéis/Alojamento de baixo custo/Hotéis-apartamentos☯Information of Hotels/Low-cost accommodation/Apartment hotels",
+      "openType": 0,
+      "deptName": "旅遊局,旅游局,Direcção dos Serviços de Turismo,Macao Government Tourism Office",
+      "updateFrequency": ""
+    },
+    "MO_RESTAURANT": {
+      "api_url": "https://api.data.gov.mo/datadir/detail/8b759bf6-3458-4f8c-be22-2de3638f4ed6",
+      "dataset_id": "8b759bf6-3458-4f8c-be22-2de3638f4ed6",
+      "title": "餐廳資料☯餐厅资料☯Informações dos Restaurantes☯Information of Restaurants",
+      "openType": 0,
+      "deptName": "旅遊局,旅游局,Direcção dos Serviços de Turismo,Macao Government Tourism Office",
+      "updateFrequency": ""
+    }
+  }
+}

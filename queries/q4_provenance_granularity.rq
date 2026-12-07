@@ -1,0 +1,5 @@
+PREFIX gba: <urn:gba-mkg:ontology#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT ?granularity (COUNT(DISTINCT ?e) AS ?n) WHERE {
+  ?e a prov:Entity ; gba:canonicalEntityId ?id ; gba:provenanceGranularity ?granularity .
+} GROUP BY ?granularity

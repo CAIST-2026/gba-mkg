@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" width="1400" height="900">
+  <style>
+    .t{font-family:Arial,Helvetica,sans-serif;fill:#111827}
+    .title{font-size:34px;font-weight:700}
+    .h{font-size:26px;font-weight:700}
+    .s{font-size:21px}
+    .xs{font-size:18px;fill:#374151}
+    .l{font-size:19px;fill:#374151}
+    .box{fill:#f8fafc;stroke:#334155;stroke-width:3;rx:16}
+    .blue{fill:#dbeafe;stroke:#1d4ed8;stroke-width:3;rx:16}
+    .green{fill:#dcfce7;stroke:#15803d;stroke-width:3;rx:16}
+    .orange{fill:#ffedd5;stroke:#c2410c;stroke-width:3;rx:16}
+    .purple{fill:#ede9fe;stroke:#6d28d9;stroke-width:3;rx:16}
+    .arrow{fill:none;stroke:#475569;stroke-width:3;}
+  </style>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker></defs>
+  <text x="700" y="52" text-anchor="middle" class="t title">GBA-MKG entity-level provenance structure</text>
+
+  <rect x="70" y="190" width="330" height="180" class="blue"/>
+  <text x="235" y="235" text-anchor="middle" class="t h">Source Record</text>
+  <text x="235" y="275" text-anchor="middle" class="t xs">gba:sourceId</text>
+  <text x="235" y="305" text-anchor="middle" class="t xs">dcterms:source · retrievedDate</text>
+  <text x="235" y="335" text-anchor="middle" class="t xs">snapshot · license</text>
+
+  <rect x="535" y="190" width="330" height="180" class="box"/>
+  <text x="700" y="235" text-anchor="middle" class="t h">Canonical Entity</text>
+  <text x="700" y="275" text-anchor="middle" class="t xs">urn:gba-mkg:entity:{id}</text>
+  <text x="700" y="305" text-anchor="middle" class="t xs">gba:canonicalEntityId</text>
+  <text x="700" y="335" text-anchor="middle" class="t xs">prov:Entity</text>
+
+  <rect x="1000" y="190" width="330" height="180" class="green"/>
+  <text x="1165" y="235" text-anchor="middle" class="t h">Language Views</text>
+  <text x="1165" y="275" text-anchor="middle" class="t s">57,439 views</text>
+  <text x="1165" y="305" text-anchor="middle" class="t xs">zh · en · pt · yue slot</text>
+  <text x="1165" y="335" text-anchor="middle" class="t xs">same-source identity</text>
+
+  <rect x="70" y="500" width="330" height="170" class="purple"/>
+  <text x="235" y="545" text-anchor="middle" class="t h">Provider Agent</text>
+  <text x="235" y="585" text-anchor="middle" class="t s">18 agents</text>
+  <text x="235" y="620" text-anchor="middle" class="t xs">prov:Agent</text>
+
+  <rect x="535" y="500" width="330" height="170" class="orange"/>
+  <text x="700" y="545" text-anchor="middle" class="t h">Processing Activity</text>
+  <text x="700" y="585" text-anchor="middle" class="t s">7 activities</text>
+  <text x="700" y="620" text-anchor="middle" class="t xs">collection · integration · RDF · rights</text>
+
+  <rect x="1000" y="500" width="330" height="170" class="box"/>
+  <text x="1165" y="545" text-anchor="middle" class="t h">Rights and Reuse</text>
+  <text x="1165" y="585" text-anchor="middle" class="t xs">source-specific conditions</text>
+  <text x="1165" y="620" text-anchor="middle" class="t xs">no blanket dataset licence</text>
+
+  <path d="M400,280 C455,280 480,280 535,280" class="arrow" data-arrowhead="geometry"/>
+  <polygon points="535.0,280.0 524.0,285.0 524.0,275.0" fill="#475569" data-generated-arrowhead="1"/>
+  <text x="465" y="265" text-anchor="middle" class="t l">prov:wasDerivedFrom</text>
+
+  <path d="M865,280 C920,280 945,280 1000,280" class="arrow" data-arrowhead="geometry"/>
+  <polygon points="1000.0,280.0 989.0,285.0 989.0,275.0" fill="#475569" data-generated-arrowhead="1"/>
+  <text x="930" y="265" text-anchor="middle" class="t l">language views</text>
+
+  <path d="M235,500 C235,450 235,430 235,370" class="arrow" data-arrowhead="geometry"/>
+  <polygon points="235.0,370.0 240.0,381.0 230.0,381.0" fill="#475569" data-generated-arrowhead="1"/>
+  <text x="250" y="435" class="t l">wasAttributedTo</text>
+
+  <path d="M700,500 C700,450 700,430 700,370" class="arrow" data-arrowhead="geometry"/>
+  <polygon points="700.0,370.0 705.0,381.0 695.0,381.0" fill="#475569" data-generated-arrowhead="1"/>
+  <text x="715" y="435" class="t l">wasGeneratedBy</text>
+
+  <path d="M400,585 C455,585 480,585 535,585" class="arrow" data-arrowhead="geometry"/>
+  <polygon points="535.0,585.0 524.0,590.0 524.0,580.0" fill="#475569" data-generated-arrowhead="1"/>
+  <text x="465" y="570" text-anchor="middle" class="t l">prov:used</text>
+
+  <path d="M865,585 C920,585 945,585 1000,585" class="arrow" data-arrowhead="geometry"/>
+  <polygon points="1000.0,585.0 989.0,590.0 989.0,580.0" fill="#475569" data-generated-arrowhead="1"/>
+  <text x="930" y="570" text-anchor="middle" class="t l">rights status</text>
+
+  <rect x="300" y="750" width="800" height="75" class="green"/>
+  <text x="700" y="797" text-anchor="middle" class="t h">Field-level lineage is not claimed.</text>
+  <text x="700" y="875" text-anchor="middle" class="t l">The graph records source-record granularity for 28,122 canonical entities and 966,813 PROV-O triples.</text>
+
+</svg>

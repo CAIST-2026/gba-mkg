@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Candidate release citation metadata. DOI must be added after repository deposit."
+title: "A source-traceable multilingual knowledge graph for the Guangdong-Hong Kong-Macao Greater Bay Area"
+version: "v5-round4-candidate"
+date-released: 2026-12-07
+authors:
+  - family-names: "Sun"
+    given-names: "Yuxiang"
+    orcid: "https://orcid.org/0000-0003-0165-7664"
+    affiliation: "School of Cybersecurity, Guangzhou Software University"
+  - family-names: "Yin"
+    given-names: "Nan"
+    orcid: "https://orcid.org/0009-0007-3506-9592"
+    affiliation: "School of Cybersecurity, Guangzhou Software University"

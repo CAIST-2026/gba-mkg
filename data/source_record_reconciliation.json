@@ -1,0 +1,246 @@
+{
+  "generated_utc": "2026-12-07T06:50:28.863661+00:00",
+  "inputs": {
+    "entity_universe_v35": {
+      "rows": 28122,
+      "sha256": "d6bbe4c23b1c2cceeab874fa162e8855dcd23eab88d43645bc72abc292a46372"
+    },
+    "entity_provenance_index": {
+      "rows": 28122,
+      "sha256": "1cb8efab41516b20825adcdfe7a512fd6eecd9308b190a1c6850e0b80716f700"
+    },
+    "rights_clearance_20261206": {
+      "rows": 18,
+      "sha256": "9637ef390e1369c1ab36a7847e03f3732f74d86c4a7e132455eb8006b7805e05"
+    },
+    "source_inventory": {
+      "rows": 21,
+      "integrated": 18,
+      "archived": 3,
+      "sha256": "9d8c0cbeb335f3869eb9e8c3bf19b23becb833154ba32c7e74cc417f9df202a9"
+    },
+    "terms_evidence": {
+      "top_level_keys": [
+        "legal_note",
+        "macao_dataset_api",
+        "review_date",
+        "review_scope",
+        "terms_pages"
+      ],
+      "sha256": "fd0b629aaa44be1f5f2339b17b1950cdca22efc0b739b8a77a46532b4de30f70"
+    },
+    "prov_o_graph": {
+      "sha256": "09d6f76910bdbf8b9105ef8164e8a10dff505b0ce1ef072d109048ed20f8ac7d",
+      "bytes": 61145480
+    }
+  },
+  "canonical_entities": 28122,
+  "source_records": 28122,
+  "one_to_one_entity_source_record": true,
+  "missing_in_prov": [],
+  "extra_in_prov": [],
+  "duplicate_entity_ids": [],
+  "duplicate_source_records": [],
+  "multi_source_entities": [],
+  "unassigned_source_records": 0,
+  "source_counts": {
+    "HK_CHSC_PRIMARY_2026": 502,
+    "HK_CSDI_CMCLINIC": 3,
+    "HK_CSDI_HISTORIC": 1182,
+    "HK_CSDI_MUSEUM": 18,
+    "HK_CSDI_POLICE": 40,
+    "HK_CSDI_UGC": 8,
+    "HK_DSS_SCHOOL": 78,
+    "HK_FEHD_FAC": 1352,
+    "HK_REST_LIC": 17275,
+    "HK_SCHOOL_DENTAL_2026": 9,
+    "MO_BAR": 102,
+    "MO_DSEC_CONTED": 1000,
+    "MO_DSEC_HEALTHCTR": 6,
+    "MO_DSEC_HEI": 14,
+    "MO_DSEC_NONSCH": 77,
+    "MO_HOTEL": 154,
+    "MO_RESTAURANT": 668,
+    "WD": 5634
+  },
+  "source_counts_cross_file_mismatches": {},
+  "rights_by_source": {
+    "HK_CHSC_PRIMARY_2026": {
+      "rights_clearance_status": "CLEARED_WITH_CONDITIONS",
+      "entity_rows": 502,
+      "provenance_rows": 502
+    },
+    "HK_CSDI_CMCLINIC": {
+      "rights_clearance_status": "CLEARED_WITH_CONDITIONS",
+      "entity_rows": 3,
+      "provenance_rows": 3
+    },
+    "HK_CSDI_HISTORIC": {
+      "rights_clearance_status": "CLEARED_WITH_CONDITIONS",
+      "entity_rows": 1182,
+      "provenance_rows": 1182
+    },
+    "HK_CSDI_MUSEUM": {
+      "rights_clearance_status": "CLEARED_WITH_CONDITIONS",
+      "entity_rows": 18,
+      "provenance_rows": 18
+    },
+    "HK_CSDI_POLICE": {
+      "rights_clearance_status": "CLEARED_WITH_CONDITIONS",
+      "entity_rows": 40,
+      "provenance_rows": 40
+    },
+    "HK_CSDI_UGC": {
+      "rights_clearance_status": "CLEARED_WITH_CONDITIONS",
+      "entity_rows": 8,
+      "provenance_rows": 8
+    },
+    "HK_DSS_SCHOOL": {
+      "rights_clearance_status": "CLEARED_WITH_CONDITIONS",
+      "entity_rows": 78,
+      "provenance_rows": 78
+    },
+    "HK_FEHD_FAC": {
+      "rights_clearance_status": "CLEARED_WITH_CONDITIONS",
+      "entity_rows": 1352,
+      "provenance_rows": 1352
+    },
+    "HK_REST_LIC": {
+      "rights_clearance_status": "CLEARED_WITH_CONDITIONS",
+      "entity_rows": 17275,
+      "provenance_rows": 17275
+    },
+    "HK_SCHOOL_DENTAL_2026": {
+      "rights_clearance_status": "CLEARED_WITH_CONDITIONS",
+      "entity_rows": 9,
+      "provenance_rows": 9
+    },
+    "MO_BAR": {
+      "rights_clearance_status": "CLEARED_WITH_CONDITIONS",
+      "entity_rows": 102,
+      "provenance_rows": 102
+    },
+    "MO_DSEC_CONTED": {
+      "rights_clearance_status": "CLEARED_WITH_CONDITIONS",
+      "entity_rows": 1000,
+      "provenance_rows": 1000
+    },
+    "MO_DSEC_HEALTHCTR": {
+      "rights_clearance_status": "CLEARED_WITH_CONDITIONS",
+      "entity_rows": 6,
+      "provenance_rows": 6
+    },
+    "MO_DSEC_HEI": {
+      "rights_clearance_status": "CLEARED_WITH_CONDITIONS",
+      "entity_rows": 14,
+      "provenance_rows": 14
+    },
+    "MO_DSEC_NONSCH": {
+      "rights_clearance_status": "CLEARED_WITH_CONDITIONS",
+      "entity_rows": 77,
+      "provenance_rows": 77
+    },
+    "MO_HOTEL": {
+      "rights_clearance_status": "CLEARED_WITH_CONDITIONS",
+      "entity_rows": 154,
+      "provenance_rows": 154
+    },
+    "MO_RESTAURANT": {
+      "rights_clearance_status": "CLEARED_WITH_CONDITIONS",
+      "entity_rows": 668,
+      "provenance_rows": 668
+    },
+    "WD": {
+      "rights_clearance_status": "CLEARED",
+      "entity_rows": 5634,
+      "provenance_rows": 5634
+    }
+  },
+  "rights_status_counts": {
+    "CLEARED": 5634,
+    "CLEARED_WITH_CONDITIONS": 22488
+  },
+  "license_counts": {
+    "CC0-1.0": 5634,
+    "Macao SAR Government Open Data terms (fully-open)": 924,
+    "DATA.GOV.HK Terms and Conditions (attribution required; no resale of raw downloads)": 18705,
+    "HKSAR Government Open Data Terms of Use v1.2 (2025-05-26); free commercial/non-commercial reuse with attribution; raw downloaded data must not be resold": 1762,
+    "Macao SAR Government Open Data terms (fully-open); attribution required": 1097
+  },
+  "provenance_granularity": {
+    "source_record": 28122
+  },
+  "family_counts": {
+    "Hong Kong CSDI": 1251,
+    "Hong Kong DATA.GOV.HK": 19216,
+    "Macao Open Data Platform": 2021,
+    "Wikidata": 5634
+  },
+  "family_source_ids": {
+    "Hong Kong CSDI": [
+      "HK_CSDI_CMCLINIC",
+      "HK_CSDI_HISTORIC",
+      "HK_CSDI_MUSEUM",
+      "HK_CSDI_POLICE",
+      "HK_CSDI_UGC"
+    ],
+    "Hong Kong DATA.GOV.HK": [
+      "HK_CHSC_PRIMARY_2026",
+      "HK_DSS_SCHOOL",
+      "HK_FEHD_FAC",
+      "HK_REST_LIC",
+      "HK_SCHOOL_DENTAL_2026"
+    ],
+    "Macao Open Data Platform": [
+      "MO_BAR",
+      "MO_DSEC_CONTED",
+      "MO_DSEC_HEALTHCTR",
+      "MO_DSEC_HEI",
+      "MO_DSEC_NONSCH",
+      "MO_HOTEL",
+      "MO_RESTAURANT"
+    ],
+    "Wikidata": [
+      "WD"
+    ]
+  },
+  "family_total": 28122,
+  "contributing_sources": 18,
+  "effective_integrated_sources": 18,
+  "archived_zero_record_sources": [
+    "GD_WSJKW_HOSP_REF",
+    "MO_BUSROUTE",
+    "MO_PARKING"
+  ],
+  "source_ids_not_in_rights": [],
+  "rights_sources_not_in_provenance": [],
+  "source_ids_not_in_inventory": [],
+  "inventory_sources_not_in_provenance": [],
+  "rights_table_entity_rows_sum": 28122,
+  "inventory_integrated_rows_sum": 28122,
+  "published_dg_family_total": 18916,
+  "authoritative_dg_family_components": {
+    "HK_CHSC_PRIMARY_2026": 502,
+    "HK_DSS_SCHOOL": 78,
+    "HK_FEHD_FAC": 1352,
+    "HK_REST_LIC": 17275,
+    "HK_SCHOOL_DENTAL_2026": 9
+  },
+  "authoritative_dg_family_total": 19216,
+  "implied_chsc_count_in_published_total": 202,
+  "delta_explained_by_chsc_transcription": 300,
+  "prov_o_graph_recount": {
+    "triples": 966813,
+    "source_record_nodes": 28122,
+    "provider_agents": 18,
+    "processing_activities": 7
+  },
+  "summary_file_counts": {
+    "entities_with_source_record": 28122,
+    "source_records": 28122,
+    "source_provider_agents": 18,
+    "processing_activities": 7,
+    "language_views_linked": 57439,
+    "provenance_triples": 966813
+  }
+}

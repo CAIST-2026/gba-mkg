@@ -1,0 +1,188 @@
+@prefix : <urn:gba-mkg:ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix wgs: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+
+<urn:gba-mkg:ontology> a owl:Ontology ;
+    rdfs:label "GBA Multilingual Knowledge Graph Ontology"@en ;
+    rdfs:label "粤港澳大湾区多语言知识图谱本体"@zh ;
+    dcterms:description "Ontology for the Greater Bay Area multilingual knowledge graph dataset. Built from documented sources; no inferred or fabricated entities."@en ;
+    owl:versionInfo "0.2.0-draft-20261206 (v5 emitted-term coverage; not a published ontology release)" .
+
+#######################################################################
+# Classes
+#######################################################################
+
+:Entity a owl:Class ;
+    rdfs:label "Entity"@en ; rdfs:label "实体"@zh ;
+    rdfs:comment "Top-level class for every curated GBA entity."@en .
+
+:GeographicEntity a owl:Class ;
+    rdfs:subClassOf :Entity ;
+    rdfs:label "Geographic entity"@en ; rdfs:label "地理实体"@zh .
+
+:AdministrativeArea a owl:Class ;
+    rdfs:subClassOf :GeographicEntity ;
+    rdfs:label "Administrative area"@en ; rdfs:label "行政区划"@zh .
+
+:Place a owl:Class ;
+    rdfs:subClassOf :GeographicEntity ;
+    rdfs:label "Place"@en ; rdfs:label "地点"@zh .
+
+:TourismEntity a owl:Class ;
+    rdfs:subClassOf :Place ;
+    rdfs:label "Tourism entity"@en ; rdfs:label "旅游资源"@zh .
+
+:CulturalHeritage a owl:Class ;
+    rdfs:subClassOf :Place ;
+    rdfs:label "Cultural heritage"@en ; rdfs:label "文化遗产"@zh .
+
+:HistoricalEntity a owl:Class ;
+    rdfs:subClassOf :Entity ;
+    rdfs:label "Historical entity"@en ; rdfs:label "历史实体"@zh .
+
+:GovernmentOrganization a owl:Class ;
+    rdfs:subClassOf :Entity ;
+    rdfs:label "Government organization"@en ; rdfs:label "政府机构"@zh .
+
+:Organization a owl:Class ;
+    rdfs:subClassOf :Entity ;
+    rdfs:label "Organization"@en ; rdfs:label "组织"@zh .
+
+:PublicFacility a owl:Class ;
+    rdfs:subClassOf :Place ;
+    rdfs:label "Public facility"@en ; rdfs:label "公共设施"@zh .
+
+:TransportationEntity a owl:Class ;
+    rdfs:subClassOf :Place ;
+    rdfs:label "Transportation entity"@en ; rdfs:label "交通设施"@zh .
+
+# Additional classes observed in the v5 language/alignment graphs.
+# No subclass axioms are asserted here where the source graph does not encode them.
+:AlignmentDataset a owl:Class ; rdfs:label "Alignment dataset metadata"@en .
+:Clinic a owl:Class ; rdfs:label "Clinic"@en .
+:DentalClinic a owl:Class ; rdfs:label "Dental clinic"@en .
+:EducationInstitution a owl:Class ; rdfs:label "Education institution"@en .
+:HealthCentre a owl:Class ; rdfs:label "Health centre"@en .
+:HistoricBuilding a owl:Class ; rdfs:label "Historic building"@en .
+:LanguageGraph a owl:Class ; rdfs:label "Language graph metadata"@en .
+:Museum a owl:Class ; rdfs:label "Museum"@en .
+:PoliceStation a owl:Class ; rdfs:label "Police station"@en .
+:PrimarySchool a owl:Class ; rdfs:label "Primary school"@en .
+:School a owl:Class ; rdfs:label "School"@en .
+:University a owl:Class ; rdfs:label "University"@en .
+
+#######################################################################
+# Properties
+#######################################################################
+
+:locatedIn a owl:ObjectProperty ;
+    rdfs:label "located in"@en ; rdfs:label "位于"@zh ;
+    rdfs:domain :Entity ; rdfs:range :AdministrativeArea .
+
+:hasEntityType a owl:ObjectProperty ;
+    rdfs:label "has Wikidata type"@en ;
+    rdfs:domain :Entity ; rdfs:range owl:Class .
+
+:latitude a owl:DatatypeProperty ;
+    rdfs:domain :GeographicEntity ; rdfs:range xsd:decimal .
+
+:longitude a owl:DatatypeProperty ;
+    rdfs:domain :GeographicEntity ; rdfs:range xsd:decimal .
+
+:jyutping a owl:DatatypeProperty ;
+    rdfs:label "Jyutping romanization"@en ; rdfs:label "粤拼"@yue ;
+    rdfs:domain :Entity ; rdfs:range xsd:string ;
+    rdfs:comment "Pronunciation of a name in Jyutping; never a translation or a Cantonese label."@en .
+
+:sourceId a owl:DatatypeProperty ;
+    rdfs:domain :Entity ; rdfs:range xsd:string .
+
+:sourceGraph a owl:DatatypeProperty ;
+    rdfs:domain :Entity ; rdfs:range xsd:string ;
+    rdfs:comment "Named graph that determines the license of this entity's statements."@en .
+
+:languageEvidence a owl:DatatypeProperty ;
+    rdfs:domain :Entity ; rdfs:range xsd:string ;
+    rdfs:comment "Evidence for every multilingual label; e.g. wikidata:en, official:pt."@en .
+
+:hasVerifiedLabel a owl:DatatypeProperty ;
+    rdfs:domain :Entity ; rdfs:range xsd:boolean ;
+    rdfs:comment "True only when human-verified; never inferred from source presence."@en .
+
+# Properties emitted in the v5 graphs and not declared by the archived ontology.
+# Datatype ranges follow the literal datatypes observed in the release RDF.
+:address a owl:DatatypeProperty ; rdfs:label "Address"@en ; rdfs:range xsd:string .
+:alignmentMethod a owl:DatatypeProperty ; rdfs:label "Alignment method"@en ; rdfs:range xsd:string .
+:canonicalEntityId a owl:DatatypeProperty ; rdfs:label "Canonical entity identifier"@en ; rdfs:range xsd:string .
+:cantoneseVerificationStatus a owl:DatatypeProperty ; rdfs:label "Cantonese-slot verification status"@en ; rdfs:range xsd:string .
+:entityCount a owl:DatatypeProperty ; rdfs:label "Entity count"@en ; rdfs:domain :LanguageGraph ; rdfs:range xsd:integer .
+:entityTypeLiteral a owl:DatatypeProperty ; rdfs:label "Entity type label"@en ; rdfs:range xsd:string .
+:generatedAt a owl:DatatypeProperty ; rdfs:label "Generation timestamp"@en ; rdfs:domain :LanguageGraph ; rdfs:range xsd:string .
+:languageCode a owl:DatatypeProperty ; rdfs:label "Language code"@en ; rdfs:range xsd:string .
+:languageOrigin a owl:DatatypeProperty ; rdfs:label "Language-label origin"@en ; rdfs:range xsd:string .
+:modelAConfidence a owl:DatatypeProperty ; rdfs:label "Model A confidence"@en ; rdfs:range xsd:decimal .
+:modelAEvidenceLevel a owl:DatatypeProperty ; rdfs:label "Model A evidence level"@en ; rdfs:range xsd:string .
+:modelBConfidence a owl:DatatypeProperty ; rdfs:label "Model B confidence"@en ; rdfs:range xsd:decimal .
+:modelBEvidenceLevel a owl:DatatypeProperty ; rdfs:label "Model B evidence level"@en ; rdfs:range xsd:string .
+:notHumanGold a owl:DatatypeProperty ; rdfs:label "Not human gold"@en ; rdfs:range xsd:boolean .
+:officialId a owl:DatatypeProperty ; rdfs:label "Official source identifier"@en ; rdfs:range xsd:string .
+:pairId a owl:DatatypeProperty ; rdfs:label "Candidate pair identifier"@en ; rdfs:range xsd:string .
+:provenanceEvidence a owl:DatatypeProperty ; rdfs:label "Provenance evidence"@en ; rdfs:range xsd:string .
+:retrievedDate a owl:DatatypeProperty ; rdfs:label "Retrieval date"@en ; rdfs:range xsd:string .
+:sameSourceLinkCount a owl:DatatypeProperty ; rdfs:label "Same-source link count"@en ; rdfs:range xsd:integer .
+:script a owl:DatatypeProperty ; rdfs:label "Writing script"@en ; rdfs:range xsd:string .
+:silverMatchLinkCount a owl:DatatypeProperty ; rdfs:label "Silver match link count"@en ; rdfs:range xsd:integer .
+:silverPairCount a owl:DatatypeProperty ; rdfs:label "Silver pair count"@en ; rdfs:range xsd:integer .
+:snapshot a owl:DatatypeProperty ; rdfs:label "Source snapshot identifier"@en ; rdfs:range xsd:string .
+:sourceEntityId a owl:DatatypeProperty ; rdfs:label "Source candidate entity identifier"@en ; rdfs:range xsd:string .
+:standardType a owl:DatatypeProperty ; rdfs:label "Standardized type label"@en ; rdfs:range xsd:string .
+:targetEntityId a owl:DatatypeProperty ; rdfs:label "Target candidate entity identifier"@en ; rdfs:range xsd:string .
+
+#######################################################################
+# Reused vocabularies: SKOS labels, PROV-O provenance, geo coordinates
+#######################################################################
+
+skos:prefLabel rdfs:comment "Used with language tags zh, en, pt and yue. yue is distinct from zh."@en .
+skos:altLabel rdfs:comment "Used for all collected aliases with preserved language tags."@en .
+prov:wasDerivedFrom rdfs:comment "Points to the original source entity, e.g. wd:Q..."@en .
+dcterms:license rdfs:comment "Per-source license; see documentation/licensing_report.md."@en .
+wgs:lat rdfs:comment "WGS84 latitude."@en .
+wgs:long rdfs:comment "WGS84 longitude."@en .
+
+#######################################################################
+# Round 2 provenance and rights terms
+#######################################################################
+
+:SourceRecord a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Source record"@en ;
+    rdfs:comment "A concrete record in an original source dataset."@en .
+
+:SourceProvider a owl:Class ;
+    rdfs:subClassOf prov:Agent ;
+    rdfs:label "Source provider"@en .
+
+:ProcessingActivity a owl:Class ;
+    rdfs:subClassOf prov:Activity ;
+    rdfs:label "Processing activity"@en .
+
+:datasetUrl a owl:DatatypeProperty ; rdfs:label "Dataset URL"@en ; rdfs:range xsd:string .
+:termsUrl a owl:DatatypeProperty ; rdfs:label "Terms URL"@en ; rdfs:range xsd:string .
+:downloadUrl a owl:DatatypeProperty ; rdfs:label "Original download URL"@en ; rdfs:range xsd:string .
+:originalFilename a owl:DatatypeProperty ; rdfs:label "Original filename"@en ; rdfs:range xsd:string .
+:sha256 a owl:DatatypeProperty ; rdfs:label "SHA-256 of source artifact"@en ; rdfs:range xsd:string .
+:sourceProviderAgent a owl:ObjectProperty ; rdfs:label "Source provider agent"@en ; rdfs:range :SourceProvider .
+:rightsClearanceStatus a owl:DatatypeProperty ; rdfs:label "Rights clearance status"@en ; rdfs:range xsd:string .
+:rightsReviewDate a owl:DatatypeProperty ; rdfs:label "Rights review date"@en ; rdfs:range xsd:string .
+:provenanceGranularity a owl:DatatypeProperty ; rdfs:label "Provenance granularity"@en ; rdfs:range xsd:string .
+:hasLanguageView a owl:ObjectProperty ; rdfs:label "Has language view"@en .
+:identityBasis a owl:DatatypeProperty ; rdfs:label "Identity basis"@en ; rdfs:range xsd:string .
+:originalPredicate a owl:ObjectProperty ; rdfs:label "Original predicate retained for audit"@en .
+:currentPredicate a owl:ObjectProperty ; rdfs:label "Current semantic predicate"@en .
+:supersededBy a owl:ObjectProperty ; rdfs:label "Superseded by"@en .
