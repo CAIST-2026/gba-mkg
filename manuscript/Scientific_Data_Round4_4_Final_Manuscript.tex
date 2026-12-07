@@ -3,15 +3,17 @@
 \usepackage{amsmath,amssymb,amsfonts}
 \usepackage{booktabs}
 \usepackage{url}
+\usepackage{needspace}
 \raggedbottom
 \begin{document}
 \title[GBA-MKG]{A source-traceable multilingual knowledge graph for the Guangdong--Hong Kong--Macao Greater Bay Area}
 
-\author*[1]{\fnm{Yuxiang} \sur{Sun}\,\href{https://orcid.org/0000-0003-0165-7664}{ORCID: 0000-0003-0165-7664}}
-\author[1]{\fnm{Nan} \sur{Yin}\,\href{https://orcid.org/0009-0007-3506-9592}{ORCID: 0009-0007-3506-9592}}
-\affil*[1]{\orgdiv{School of Cybersecurity}, \orgname{Guangzhou Software University}, \orgaddress{\city{Guangzhou}, \country{China}}}
+\author[1]{\fnm{Yuxiang} \sur{Sun}\,\href{https://orcid.org/0000-0003-0165-7664}{ORCID: 0000-0003-0165-7664}\,(\texttt{syx@mail.gzus.edu.cn})}
+\author*[2]{\fnm{Nan} \sur{Yin}\,\href{https://orcid.org/0009-0007-3506-9592}{ORCID: 0009-0007-3506-9592}\email{yn@caist.ca}}
+\affil[1]{\orgdiv{School of Cyberspace Security}, \orgname{Guangzhou University of Software}, \orgaddress{\city{Guangzhou}, \country{China}}}
+\affil[2]{\orgname{Canada Advanced Institute of Science and Technology}, \orgaddress{\country{Canada}}}
 
-\abstract{GBA-MKG is a versioned, source-traceable multilingual knowledge graph of the eleven-city Guangdong--Hong Kong--Macao Greater Bay Area. It integrates 28,122 public records from 17 official open-data datasets and Wikidata into four language-specific RDF graphs (1,031,033 triples) and an alignment graph. A dated source-terms review conditionally cleared the 18 contributing sources for no-fee public distribution of transformed RDF under source-specific attribution conditions; no records were excluded. Entity-level PROV-O links connect 28,122 source records, seven processing activities, 18 provider agents and 57,439 language views. A 240-pair annotation table preserves two independent model assessments, 76 recorded human decisions and separately labelled project-selection fields. Technical validation includes RDF parsing, SHACL conformance, checksum verification, provenance queries and deterministic label rebuild. Model A/B agreement was 173/240 (Cohen's $\kappa=0.6047$); model outputs are not gold-standard labels. The yue slot is source-assigned and not linguistically validated. Repository, DOI, code licence, author declarations and reviewer access are externally blocked.}
+\abstract{GBA-MKG is a versioned, source-traceable multilingual knowledge graph of the eleven-city Guangdong--Hong Kong--Macao Greater Bay Area. It integrates 28,122 public records from 17 official open-data datasets and Wikidata into four language-specific RDF graphs (1,031,033 triples) and an alignment graph. A dated source-terms review conditionally cleared the 18 contributing sources for no-fee public distribution of transformed RDF under source-specific attribution conditions; no records were excluded. Entity-level PROV-O links connect 28,122 source records, seven processing activities, 18 provider agents and 57,439 language views. A 240-pair annotation table preserves two independent model assessments, 76 recorded human decisions and separately labelled project-selection fields. Technical validation includes RDF parsing, SHACL conformance, checksum verification, provenance queries and deterministic label rebuild. Model A/B agreement was 173/240 (Cohen's $\kappa=0.6047$); model outputs are not gold-standard labels. The yue slot is source-assigned and not linguistically validated. Data and code share one GitHub repository (CAIST-2026/gba-mkg); a versioned \texttt{v1.0.0} Release is created for the audited snapshot. Persistent DOI, anonymous reviewer access, code licence and remaining author declarations remain externally blocked.}
 
 \keywords{knowledge graph, linked data, multilingual data, Greater Bay Area, entity alignment, provenance}
 \maketitle
@@ -23,7 +25,7 @@ Cross-lingual entity alignment has developed from embedding-based and graph-stru
 
 The release is organized as four language-specific RDF graphs and a separate alignment graph. Chinese (zh) and English (en) views provide broad regional coverage drawn mainly from Wikidata and Hong Kong official records; Portuguese (pt) is concentrated in Macao official records and Wikidata labels; the yue view preserves source-assigned values in a Cantonese-designated slot. The 28,122-record entity universe is represented as 57,439 language-view records across the four graphs. The alignment graph contains 30,985 same-source \texttt{owl:sameAs} links and 207 model-assisted \texttt{skos:closeMatch} links. The original 207 \texttt{skos:exactMatch} assertions are retained as reified audit records, not as live semantic claims. A machine-readable 240-pair table records two independent model assessments, 76 recorded human decisions and the project-selected label with its provenance.
 
-GBA-MKG supports two complementary research uses. First, the 3,238 candidate pairs, the 240-pair annotation table and the two alignment relations provide a concrete basis for studying cross-lingual heterogeneous entity alignment across Wikidata and Hong Kong and Macao official records, including evidence grading and explicit abstention. Second, the four language graphs share canonical identifiers, source records and provenance, enabling cross-lingual knowledge entity retrieval: a query expressed in one language can be expanded through same-source language views and, with explicit caution, through model-assisted \texttt{skos:closeMatch} candidates. Retrieval quality is constrained by uneven language coverage, especially Portuguese and the yue slot, and by the unverified linguistic status of the yue slot. Its main limitations are documented as part of the resource: Portuguese and yue-slot coverage is sparse; the yue slot is not independently validated as Cantonese; no machine translation was used to fill missing language slots; and model-assisted labels are distinguished from human decisions. Source-specific reuse conditions are recorded per source. A dated source-terms review conditionally cleared all 18 integrated sources for no-fee public distribution under source-specific attribution conditions, but repository, DOI, code licence, reviewer access and final author metadata remain externally blocked.
+GBA-MKG supports two complementary research uses. First, the 3,238 candidate pairs, the 240-pair annotation table and the two alignment relations provide a concrete basis for studying cross-lingual heterogeneous entity alignment across Wikidata and Hong Kong and Macao official records, including evidence grading and explicit abstention. Second, the four language graphs share canonical identifiers, source records and provenance, enabling cross-lingual knowledge entity retrieval: a query expressed in one language can be expanded through same-source language views and, with explicit caution, through model-assisted \texttt{skos:closeMatch} candidates. Retrieval quality is constrained by uneven language coverage, especially Portuguese and the yue slot, and by the unverified linguistic status of the yue slot. Its main limitations are documented as part of the resource: Portuguese and yue-slot coverage is sparse; the yue slot is not independently validated as Cantonese; no machine translation was used to fill missing language slots; and model-assisted labels are distinguished from human decisions. Source-specific reuse conditions are recorded per source. A dated source-terms review conditionally cleared all 18 integrated sources for no-fee public distribution under source-specific attribution conditions, but persistent DOI, code licence, reviewer access and final author metadata remain externally blocked.
 
 \section{Methods}\label{sec:methods}
 \subsection{Source inventory and rights review}
@@ -42,7 +44,7 @@ Rights were reviewed at source level on 2026-12-06 by fetching current official 
 \end{figure}
 
 \subsection{Entity integration and language evidence}
-Source records were integrated into a versioned entity universe of 28,122 records. Source identifiers were retained where available, including Wikidata QIDs, Hong Kong facility and licence identifiers, Macao record identifiers, and school or reference-source codes. Labels were preserved from source records; no machine translation or language-model translation was used to populate language fields. Empty language slots were left empty. Traditional and Simplified Chinese forms were retained according to their source representation. Jyutping, where present, was treated as pronunciation transcription rather than as a Cantonese translation. Language-evidence and provenance fields were preserved in the processed tables.
+Source records were integrated into a versioned entity universe of 28,122 records. Each source record is assigned a canonical identifier within the released entity universe. Canonical identifiers do not imply that records from different providers have been deduplicated into a single real-world entity; cross-source correspondences are represented separately as candidate alignment relations. Source identifiers were retained where available, including Wikidata QIDs, Hong Kong facility and licence identifiers, Macao record identifiers, and school or reference-source codes. Labels were preserved from source records; no machine translation or language-model translation was used to populate language fields. Empty language slots were left empty. Traditional and Simplified Chinese forms were retained according to their source representation. Jyutping, where present, was treated as pronunciation transcription rather than as a Cantonese translation. Language-evidence and provenance fields were preserved in the processed tables.
 
 \subsection{Candidate generation and annotation}
 Cross-source entity resolution was treated as a candidate-generation problem rather than an identity decision. A deterministic candidate pool of 3,238 pairs was constructed from shared or comparable names, identifiers, entity types, addresses and coordinates, with caps applied to high-frequency generic names. A 240-pair annotation sample was prepared by deterministic stratified ranking with seed 20261204. For leakage planning, the 240 pairs were grouped into 212 entity-level connected components and assigned to train (145 pairs), validation (57 pairs) and test (38 pairs) planning files with zero cross-partition entity overlap. The released 240-pair curation table has no partition field, and no model was trained, tuned or evaluated on these partitions; they are planning artifacts, not an evaluation experiment. Formal model assessment was conducted on all 240 pairs in four deterministic batches of 60 pairs.
@@ -61,10 +63,10 @@ Entity-level provenance was added from the processed provenance tables, entity u
 \end{figure}
 
 \section{Data Records}\label{sec:datarecords}
-The repository-ready candidate release is organized as follows. All paths are relative to the release root.
+Data and code are stored in the same private GitHub repository (\url{https://github.com/CAIST-2026/gba-mkg}) and are identified in this audit by commit \texttt{d38e3055430b2482cfad87f91b161bfa6fd4e2ba}. Data are organized under \texttt{rdf/}, \texttt{data/}, \texttt{provenance/}, \texttt{rights/}, \texttt{ontology/}, \texttt{queries/} and \texttt{validation/}; code is under \texttt{scripts/}. All paths below are relative to the repository root.
 
 \begin{itemize}
-\item \texttt{README.md}, \texttt{DATA\_DICTIONARY.md}, \texttt{Release\_Manifest.csv} and \texttt{SHA256SUMS.txt}: release documentation, field descriptions and integrity manifest.
+\item \texttt{README.md}, \texttt{docs/DATA\_DICTIONARY.md}, \texttt{Release\_Manifest.csv} and \texttt{SHA256SUMS.txt}: release documentation, field descriptions and integrity manifest.
 \item \texttt{rdf/gba\_kg\_zh.ttl}, \texttt{rdf/gba\_kg\_en.ttl}, \texttt{rdf/gba\_kg\_pt.ttl}, \texttt{rdf/gba\_kg\_yue.ttl}: Turtle language graphs. Each entity node carries \texttt{gba:canonicalEntityId}, \texttt{gba:languageCode}, a SKOS preferred label, optional alternative labels, optional WGS84 coordinates, source identifier and language-evidence fields.
 \item \texttt{rdf/gba\_entity\_alignments\_round2.ttl}: round-2 alignment graph. It contains \texttt{owl:sameAs} links, live \texttt{skos:closeMatch} links, and reified audit records for the original \texttt{skos:exactMatch} links.
 \item \texttt{rdf/gba\_entity\_alignments\_v5\_baseline.ttl}: unchanged baseline alignment graph for audit.
@@ -99,40 +101,7 @@ Cantonese slot (yue) & 1,699 & 6.04\% & 36,876\\
 \end{tabular}
 \end{table}
 
-Table~\ref{tab:slots} summarizes how many language slots are populated per entity, and Table~\ref{tab:pairs} reports pairwise co-coverage. These two views distinguish explicit multi-language records from language views that merely share a canonical identifier.
-
-\begin{table}[!ht]
-\caption{Language-slot distribution across the 28,122-record entity universe.}\label{tab:slots}
-\begin{tabular}{lrr}
-\toprule
-Non-empty slots & Entities & Share\\
-\midrule
-0 & 42 & 0.15\%\\
-1 & 307 & 1.09\%\\
-2 & 26,227 & 93.26\%\\
-3 & 1,506 & 5.36\%\\
-4 & 40 & 0.14\%\\
-\bottomrule
-\end{tabular}
-\end{table}
-
-\begin{table}[!ht]
-\caption{Pairwise language co-coverage. Counts are entities with a non-empty label in both slots.}\label{tab:pairs}
-\begin{tabular}{lrr}
-\toprule
-Language pair & Entities & Share\\
-\midrule
-zh--en & 25,541 & 90.82\%\\
-zh--pt & 2,101 & 7.47\%\\
-zh--yue & 602 & 2.14\%\\
-en--pt & 1,022 & 3.63\%\\
-en--yue & 1,679 & 5.97\%\\
-pt--yue & 40 & 0.14\%\\
-\bottomrule
-\end{tabular}
-\end{table}
-
-Slot presence measures label availability only; it does not establish translation equivalence or language identification. The yue slot remains unverified.
+Detailed language-slot and pairwise co-coverage distributions are provided in Supplementary Tables S1 and S2. These views distinguish explicit multi-language records from language views that merely share a canonical identifier, but slot presence measures label availability only and does not establish translation equivalence or language identification. The yue slot remains unverified.
 
 Provider families differ substantially in record volume (Table~\ref{tab:families}). Source coverage is uneven (Table~\ref{tab:sources}). Hong Kong restaurant licence records and Wikidata account for 81.46\% of the entity universe. This source mix should be considered when interpreting regional or domain coverage.
 
@@ -245,11 +214,14 @@ PROV-O triples & 966,813\\
 All four language graphs were reparsed with \texttt{rdflib} 7.6.0 and conformed to the packaged v5 SHACL shapes with zero violations. The round-2 provenance graph also conformed to a dedicated SHACL shape set with zero violations. The round-2 alignment graph contains 30,985 \texttt{owl:sameAs} links, 207 \texttt{skos:closeMatch} links, zero asserted \texttt{skos:exactMatch} links and 207 reified original \texttt{skos:exactMatch} audit records. No \texttt{owl:sameAs} link crosses distinct canonical entities. The original \texttt{skos:exactMatch} links formed 200 components with a largest component of three language views; under the round-2 \texttt{skos:closeMatch} relation, transitive identity propagation is no longer asserted.
 
 \subsection{Annotation reliability}
-All 240 pair IDs were unique and consistent across the base table, both raw model tables and the final table. No label-mapping, sample-order or entity-ID mismatch was found. Model A/B exact agreement was 173/240 (72.08\%, Cohen's $\kappa=0.6047$, bootstrap 95\% CI 0.5414--0.6709). The 76 recorded human decisions comprised 67 \texttt{MATCH}, six \texttt{NON\_MATCH} and three \texttt{RELATED}; Model C v2 returned 73 \texttt{UNCERTAIN} and three \texttt{RELATED}, with exact agreement of 0/76. All 76 Model C inputs were marked evidence-insufficient, and Model C issued no \texttt{MATCH} or \texttt{NON\_MATCH} decision. These figures are curation traces, not evidence that Model C is more accurate than the recorded human decisions. The exported answer table contains only pair identifiers and decisions, without annotator identifier, timestamp or reasoning; it is therefore retained as single-reviewer evidence and is not used as the project-selected label, nor claimed as independent dual-human annotation or a human Gold Standard.
+All 240 pair IDs were unique and consistent across the base table, both raw model tables and the final table. No label-mapping, sample-order or entity-ID mismatch was found. Model A/B exact agreement was 173/240 (72.08\%, Cohen's $\kappa=0.6047$, bootstrap 95\% CI 0.5414--0.6709). The 76 recorded human decisions comprised 67 \texttt{MATCH}, six \texttt{NON\_MATCH} and three \texttt{RELATED}; Model C v2 returned 73 \texttt{UNCERTAIN} and three \texttt{RELATED}, with exact agreement of 0/76. All 76 Model C inputs were marked evidence-insufficient, and Model C issued no \texttt{MATCH} or \texttt{NON\_MATCH} decision. These figures are curation traces, not evidence that Model C is more accurate than the recorded human decisions. A pair-level cross-tabulation of Model C v2 against the 76 single-reviewer decisions is provided in the release annotation audit; exact agreement was 0/76 and the comparison is descriptive, not an accuracy estimate. The exported answer table contains only pair identifiers and decisions, without annotator identifier, timestamp or reasoning; it is therefore retained as single-reviewer evidence and is not used as the project-selected label, nor claimed as independent dual-human annotation or a human Gold Standard.
 
+\enlargethispage{5\baselineskip}
 \subsection{Reproducibility and integrity}
 In a clean virtual environment with Python 3.13.12, \texttt{rdflib} 7.6.0 and \texttt{pyshacl} 0.40.2, the four language graphs were rebuilt with byte-identical SHA-256 hashes, and the v5 baseline alignment graph was rebuilt as an isomorphic RDF graph. The round-2 alignment graph was reparsed and validated but was not byte-rebuilt by a deterministic script. The 58 checksums in the repository-release package were verified, and an earlier 82-file submission package was also verified in Round 2; the 240-row pair-label table was rebuilt with a byte-identical SHA-256 hash. Six packaged SPARQL examples and four provenance queries all executed successfully in the prior reproducibility run. The full pipeline from primary sources was not re-executed; reproducibility is therefore demonstrated from processed snapshots, not claimed as a raw-source end-to-end rebuild.
 
+\enlargethispage{8\baselineskip}
+\needspace{7\baselineskip}
 \section{Usage Notes}\label{sec:usage}
 Users should select a language graph according to the intended label view and preserve source-specific license and provenance fields when extracting records. The yue graph should be described as a Cantonese-designated slot with unverified linguistic status; it should not be used as a validated Cantonese lexicon. Same-source \texttt{owl:sameAs} links connect language views of one source record. Live \texttt{skos:closeMatch} links are model-assisted candidates and should not be treated as human-confirmed identity statements.
 
@@ -284,14 +256,16 @@ SELECT (COUNT(DISTINCT ?lv) AS ?n) WHERE {
 }
 \end{verbatim}
 
+\enlargethispage{4\baselineskip}
+\needspace{10\baselineskip}
 \section{Data Availability}\label{sec:dataavailability}
-The rights-reviewed candidate dataset is repository-ready but has not been deposited in a persistent repository. Repository name, repository URL and DOI are \textbf{BLOCKED}: no repository account, deposit authorization or persistent identifier has been provided. No anonymous reviewer access link is available; this is \textbf{BLOCKED} by the same repository decision. The locally packaged release preserves per-source attribution and applies no blanket licence. The 18 integrated sources are conditionally cleared for no-fee public distribution with the attribution and condition sets recorded in \texttt{rights\_clearance\_20261206.csv}. No resale right is asserted for DATA.GOV.HK sources.
+The dataset and code share one GitHub repository at \url{https://github.com/CAIST-2026/gba-mkg}; a versioned \texttt{v1.0.0} Release records the final audited snapshot. The repository remains private, so the Release is not an anonymous public download. Data reside in \texttt{rdf/}, \texttt{data/}, \texttt{provenance/}, \texttt{rights/}, \texttt{ontology/}, \texttt{queries/} and \texttt{validation/}; core files include four Turtle language graphs, two alignment graphs, the PROV-O graph, the 240-pair label table, the 76 recorded human decisions, the Model C v2 table, the entity universe and the rights table. \texttt{Release\_Manifest.csv} and \texttt{SHA256SUMS.txt} cover 101 checksum-controlled release files; the two manifest files themselves are unchecksummed. Earlier 58-file and 82-file checksum packages are historical audit scopes, not competing versions of the current inventory. Integrity is verified with \texttt{shasum -a 256 -c SHA256SUMS.txt}. A persistent DOI and anonymous reviewer access remain \textbf{BLOCKED} pending Zenodo deposition. Source-specific conditions are recorded in \texttt{rights\_clearance\_20261206.csv}; no blanket licence or resale right is asserted for DATA.GOV.HK sources.
 
 \section{Code Availability}\label{sec:codeavailability}
-The release includes scripts for data collection and processing, RDF construction, deterministic pair-label integration, rights verification, provenance generation, figure generation and validation. The pinned environment is provided in \texttt{environment/requirements.lock.txt}. Code repository, version or commit, and licence are \textbf{BLOCKED} pending author approval of the code host, release version and licence. The full raw-source-to-RDF pipeline has not been re-executed in this round.
+Code is in the same repository under \texttt{scripts/} and is included in the \texttt{v1.0.0} Release; no separate Data or Code repository was created. Main scripts cover collection, RDF construction, pair-label integration, rights, provenance, figures, consistency auditing and validation, with rebuild scripts under \texttt{scripts/rebuild/}. The environment is pinned in \texttt{environment/requirements.lock.txt}, and \texttt{SHA256SUMS.txt} supports artifact verification. Because the repository is private, anonymous public access is not provided by GitHub alone; the code licence remains \textbf{BLOCKED}. The raw-source-to-RDF pipeline was not re-executed in this round.
 
 \section*{Author Information}
-Author names and ORCID identifiers are listed on the title page. The corresponding author email is \textbf{BLOCKED}: no verified email address has been supplied. No placeholder email address is provided.
+Author names, ORCID identifiers, affiliations and email addresses are listed on the title page. Nan Yin is the corresponding author (\texttt{yn@caist.ca}).
 
 \section*{Author Contributions}
 \textbf{BLOCKED}: CRediT role assignments require author confirmation. The taxonomy to be completed is Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Data curation, Writing -- original draft, Writing -- review \& editing, Visualization, Supervision, Project administration and Funding acquisition. No role assignment is inferred from project activity.
@@ -303,34 +277,26 @@ Author names and ORCID identifiers are listed on the title page. The correspondi
 \textbf{BLOCKED}: no verified acknowledgement text has been supplied. Required source attributions are recorded separately in the rights table and must not be replaced by invented acknowledgements.
 
 \section*{Funding}
-\textbf{BLOCKED}: no funder, grant identifier or confirmed statement of no external funding has been supplied.
+This work was supported by the 2026 Research Project, Guangzhou University of Software (grant KY202649).
 
+\needspace{4\baselineskip}
 \section*{Ethics statement}
 The dataset is assembled from public place and organization records and contains no human-subject or animal data. \textbf{BLOCKED}: institutional determination of whether ethics review or exemption was required has not been supplied. No ethics approval is claimed.
 
+\enlargethispage{4\baselineskip}
+\setlength{\bibsep}{0pt}
 \begin{thebibliography}{99}
 \bibitem{wang2018gcn} Wang, Z., Lv, Q., Lan, X. \& Zhang, Y. Cross-lingual knowledge graph alignment via graph convolutional networks. In \emph{Proceedings of EMNLP 2018}, 349--357 (2018). \url{https://aclanthology.org/D18-1032/}.
-
 \bibitem{cheng2025easyea} Cheng, J., Lu, C., Yang, L., Chen, G. \& Zhang, F. EasyEA: large language model is all you need in entity alignment between knowledge graphs. In \emph{Findings of ACL 2025}, 20981--20995 (2025). \url{https://aclanthology.org/2025.findings-acl.1080/}.
-
 \bibitem{chen2025lmsurvey} Chen, Z. \emph{et al.} How do language models reshape entity alignment? A survey of LM-driven EA methods. In \emph{Proceedings of EMNLP 2025}, 23219--23234 (2025). \url{https://doi.org/10.18653/v1/2025.emnlp-main.1184}.
-
 \bibitem{wikidata} Vrande\v{c}i\'c, D. \& Kr\"otzsch, M. Wikidata: a free collaborative knowledgebase. \emph{Communications of the ACM} \textbf{57}(10), 78--85 (2014). \url{https://doi.org/10.1145/2629489}.
-
 \bibitem{rdf11} W3C RDF Working Group. RDF 1.1 Concepts and Abstract Syntax. W3C Recommendation (2014). \url{https://www.w3.org/TR/rdf11-concepts/}.
-
 \bibitem{skos} W3C Semantic Web Deployment Working Group. SKOS Simple Knowledge Organization System Reference. W3C Recommendation (2009). \url{https://www.w3.org/TR/skos-reference/}.
-
 \bibitem{prov} W3C Provenance Working Group. PROV-O: The PROV Ontology. W3C Recommendation (2013). \url{https://www.w3.org/TR/prov-o/}.
-
 \bibitem{shacl} W3C Data Shapes Working Group. Shapes Constraint Language (SHACL). W3C Recommendation (2017). \url{https://www.w3.org/TR/shacl/}.
-
 \bibitem{sun2020benchmark} Sun, R. \emph{et al.} Benchmarking Cross-lingual Knowledge Graph Alignment. \emph{Proceedings of the VLDB Endowment} \textbf{13}(12), 2809--2822 (2020). \url{https://doi.org/10.14778/3407790.3407828}.
-
 \bibitem{yang2024sealign} Yang, Y. \emph{et al.} Seg-Align: Segment Alignment for Entity Alignment in Knowledge Graphs. In \emph{Findings of the Association for Computational Linguistics: EMNLP 2024}, 5313--5325 (2024). \url{https://doi.org/10.18653/v1/2024.findings-emnlp.475}.
-
 \bibitem{hammerl2024survey} H\"ammerl, C., Sallinger, E. \& M{\"u}ller, D. A survey of entity alignment and merging methods for knowledge graphs. In \emph{Findings of the Association for Computational Linguistics: ACL 2024}, 10434--10450 (2024). \url{https://doi.org/10.18653/v1/2024.findings-acl.649}.
-
 \bibitem{feng2022labse} Feng, F. \emph{et al.} Language-agnostic BERT Sentence Embedding. In \emph{Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics}, 882--893 (2022). \url{https://doi.org/10.18653/v1/2022.acl-long.62}.
 \end{thebibliography}
 \end{document}

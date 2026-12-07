@@ -1,8 +1,8 @@
 # GBA-MKG — Final Scientific Data Release Candidate
 
-This repository contains the final, reconciled GBA-MKG release candidate. It is a self-contained snapshot of the Round 4.1 final dataset, manuscript, figures, reports, provenance, rights evidence, annotation artifacts and reproducibility scripts.
+This repository contains the final, reconciled GBA-MKG release candidate. It is a self-contained snapshot of the Round 4.4 final dataset, manuscript, figures, reports, provenance, rights evidence, annotation artifacts and reproducibility scripts.
 
-Generated: 2026-12-07T07:30:10.670102+00:00
+Generated: 2026-12-07T20:15:00+08:00
 
 ## Key reconciled figures
 
@@ -19,9 +19,9 @@ This is a **release candidate for review**, not a claimed journal submission or 
 
 ## Layout
 
-- `manuscript/`: final Round 4.1 TeX, PDF, DOCX, HTML and preview.
+- `manuscript/`: final Round 4.4 TeX, PDF, DOCX, HTML and preview.
 - `figures/`: final Figures 1--3 in SVG, PDF and PNG.
-- `reports/`: Round 4.1 reconciliation, annotation, rights and cross-consistency reports.
+- `reports/`: Round 4.4 repository, release, integrity, revision and layout reports plus earlier reconciliation, annotation, rights and cross-consistency reports.
 - `data/`: reconciled source, entity, annotation and audit tables.
 - `rdf/`: four language graphs, alignment graphs and PROV-O graph.
 - `provenance/`, `rights/`, `ontology/`, `queries/`, `validation/`, `environment/`: supporting evidence and rebuild inputs.
@@ -31,4 +31,4 @@ This is a **release candidate for review**, not a claimed journal submission or 
 
 ## Final internal status
 
-READY FOR NEXT REVIEW. External blockers are documented in `reports/Round4_1_Final_Cross_Consistency_Report.md` and `docs/DATA_AVAILABILITY.md`.
+READY FOR VERSIONED RELEASE. Version `v1.0.0` records the final audited snapshot. External blockers are documented in `reports/Round4_4_Release_and_Accessibility_Report.md` and `docs/DATA_AVAILABILITY.md`.
