@@ -1,0 +1,7 @@
+PREFIX gba: <urn:gba-mkg:ontology#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT (COUNT(DISTINCT ?lv) AS ?n) WHERE {
+  ?lv prov:wasDerivedFrom ?e .
+  ?e gba:canonicalEntityId ?id ; prov:wasDerivedFrom ?src .
+  ?src gba:sourceId ?sid ; dcterms:source ?url ; dcterms:license ?lic ; gba:retrievedDate ?date .
+}

@@ -1,0 +1,93 @@
+{
+  "generated_utc": "2026-12-07T06:49:12.644350+00:00",
+  "inputs": {
+    "policy": {
+      "sha256": "3e4f7ebc724bd5d60396d65869b4013b8b862d61723e7f961e7cc6a75fd3f026",
+      "lines": 13
+    },
+    "model_c_v1": {
+      "sha256": "700aaebd75857914315dea1263bae5b75c7811c0fe97b64ed68a3be08005e39a",
+      "rows": 76,
+      "decisions": {
+        "UNCERTAIN": 70,
+        "MATCH": 4,
+        "RELATED": 2
+      }
+    },
+    "model_c_v2": {
+      "sha256": "ae627ce57ef66d2de71b3e95534776e1558fb15475e806c26d1a6686de050b8a",
+      "rows": 76,
+      "decisions": {
+        "UNCERTAIN": 73,
+        "RELATED": 3
+      }
+    },
+    "build_script": {
+      "sha256": "c00a0bf1f2354cae6fc41aab50a809565fa166c4f47562b69f21e2491d8471c6",
+      "implements_coordinate_calculation": false
+    },
+    "final_table": {
+      "sha256": "a3c28c3f437fd1eb72a8ac511af1055786e7c5c8655f50ad8f0e14df0364b7b4",
+      "rows": 240
+    },
+    "revised_annotation_table": {
+      "sha256": "74bbf2f2f34a9bbde322b5bc9c1bb4fedafd98e9d4fe95a42f190d7015946f9a",
+      "rows": 240,
+      "partition_values": {
+        "": 240
+      },
+      "gold_label_values": {
+        "": 240
+      }
+    },
+    "raw_model_a_lines": 240,
+    "raw_model_b_lines": 240
+  },
+  "project_selected_label_source_counts": {
+    "LLM_ASSISTED_SILVER": 164,
+    "MODEL_C_CURATION_LABEL": 76
+  },
+  "project_selected_label_status_counts": {
+    "SILVER_NOT_HUMAN_VERIFIED": 164,
+    "MODEL_C_COORDINATE_PRIORITY_NOT_HUMAN_ADJUDICATION": 76
+  },
+  "c_rows": 76,
+  "c_rows_exactly_equal_model_c_v2": 76,
+  "c_pair_ids_equal_model_c_v2_ids": true,
+  "silver_rows": 164,
+  "silver_rows_exactly_equal_proposed_label": 164,
+  "silver_rows_valid_agreed_non_uncertain": 164,
+  "human_decision_rows": 76,
+  "human_decision_distribution": {
+    "MATCH": 67,
+    "RELATED": 3,
+    "NON_MATCH": 6
+  },
+  "coordinate_policy_is_narrative_only": true,
+  "evaluation_partition_artifacts": {
+    "summary_counts": {
+      "train": 145,
+      "test": 38,
+      "validation": 57
+    },
+    "file_counts": {
+      "train": 145,
+      "validation": 57,
+      "test": 38
+    },
+    "partition_values": {
+      "train": {
+        "train": 145
+      },
+      "validation": {
+        "validation": 57
+      },
+      "test": {
+        "test": 38
+      }
+    },
+    "entity_partition_leakage": {},
+    "gold_labels_filled": 0,
+    "kappa_calculated": false
+  }
+}

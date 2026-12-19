@@ -1,0 +1,51 @@
+{
+  "review_date": "2026-12-07",
+  "legal_note": "Source-terms recheck for release planning; not a legal opinion.",
+  "pages": {
+    "HK_DATAGOV_TERMS": {
+      "url": "https://data.gov.hk/en/terms-and-conditions",
+      "final_url": "https://data.gov.hk/en/terms-and-conditions",
+      "status": 200,
+      "bytes": 39948,
+      "sha256_response": "c901a8f56c42a4cbcb2502c10d3623309529500e38f5d6c247aab68c6149dde0",
+      "previous_sha256": "c901a8f56c42a4cbcb2502c10d3623309529500e38f5d6c247aab68c6149dde0",
+      "hash_matches_previous": true
+    },
+    "HK_DATAGOV_FAQ": {
+      "url": "https://data.gov.hk/en/faq",
+      "final_url": "https://data.gov.hk/en/faq",
+      "status": 200,
+      "bytes": 38219,
+      "sha256_response": "db26a1ab5ff167f23720a595840e72b8412644cda18c94f56c0f5d710d21fdde",
+      "previous_sha256": "db26a1ab5ff167f23720a595840e72b8412644cda18c94f56c0f5d710d21fdde",
+      "hash_matches_previous": true
+    },
+    "HK_CSDI_TNC": {
+      "url": "https://portal.csdi.gov.hk/csdi-webpage/doc/TNC",
+      "final_url": "https://portal.csdi.gov.hk/csdi-webpage/doc/TNC",
+      "status": 200,
+      "bytes": 21273,
+      "sha256_response": "53594dd98d9fc2177b0f53db04d80eda999b3c0cfca318ba5ef92e123c6dae0a",
+      "previous_sha256": "53594dd98d9fc2177b0f53db04d80eda999b3c0cfca318ba5ef92e123c6dae0a",
+      "hash_matches_previous": true
+    },
+    "MO_USECLAUSE": {
+      "url": "https://data.gov.mo/UseClause",
+      "final_url": "https://data.gov.mo/UseClause",
+      "status": 200,
+      "bytes": 4709,
+      "sha256_response": "2357d73e9723f0ad3e0087ed29fdfa159d9c53ca4c886474fc738b422c883ca7",
+      "previous_sha256": "2357d73e9723f0ad3e0087ed29fdfa159d9c53ca4c886474fc738b422c883ca7",
+      "hash_matches_previous": true
+    },
+    "WIKIDATA_COPYRIGHT": {
+      "url": "https://www.wikidata.org/wiki/Wikidata:Copyright",
+      "final_url": "https://www.wikidata.org/wiki/Wikidata:Copyright",
+      "status": 200,
+      "bytes": 103717,
+      "sha256_response": "3a411b6eba9746b64d1597d9d76984864274fe672325b135caf901f1d570c6db",
+      "previous_sha256": "3a411b6eba9746b64d1597d9d76984864274fe672325b135caf901f1d570c6db",
+      "hash_matches_previous": true
+    }
+  }
+}

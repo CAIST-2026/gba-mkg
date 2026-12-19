@@ -1,0 +1,63 @@
+{
+  "generated_utc": "2026-12-19T15:48:22+00:00",
+  "added_source": {
+    "source_id": "SZ_PARKS",
+    "records": 1260,
+    "snapshot": "SZPARKS_20261219T154319+0000",
+    "input_sha256": "84fe5d33fae29e8cffa4e75fbdd66251091bf7a10eeef5915abaa400e87f6a5f",
+    "input_bytes": 217602,
+    "platform_declared_records": 1320,
+    "duplicate_rows_removed": 4
+  },
+  "counts": {
+    "source_records": 29382,
+    "canonical_entities": 29382,
+    "language_views": 58699,
+    "language_graph_triples": {
+      "zh": 497587,
+      "en": 481280,
+      "pt": 36710,
+      "yue": 36876
+    },
+    "language_graph_triples_total": 1052453,
+    "prov_o_triples": 1003361,
+    "source_provider_agents": 19,
+    "processing_activities": 7,
+    "owl_sameAs": 30985,
+    "skos_closeMatch": 207,
+    "asserted_exactMatch": 0,
+    "reified_exactMatch": 207,
+    "candidate_pairs": 3238,
+    "curation_pairs": 240,
+    "human_decisions": 76,
+    "ab_agreement": "173/240",
+    "kappa": 0.6047391967,
+    "kappa_ci95": [
+      0.5414,
+      0.6709
+    ]
+  },
+  "by_source_family": {
+    "HK_DATA_GOV_HK": 19216,
+    "HK_CSDI": 1251,
+    "MO_OPEN_DATA": 2021,
+    "SZ_PARKS": 1260,
+    "WD": 5634
+  },
+  "rights_status_counts": {
+    "CLEARED_WITH_CONDITIONS": 23748,
+    "CLEARED": 5634
+  },
+  "provenance_ttl_sha256": "b2444aaf30f613c218938d00af00d79d96ad765f84630a4dfd46fee786291017",
+  "notes": [
+    "alignment pool and annotation artefacts unchanged",
+    "raw Shenzhen CSV not redistributed (terms of service prohibit transfer of acquired data resources)"
+  ],
+  "increment_from_sz_parks": {
+    "source_records": 1260,
+    "language_views": 1260,
+    "language_graph_triples": 21420,
+    "prov_o_triples": 36548,
+    "source_provider_agents": 1
+  }
+}

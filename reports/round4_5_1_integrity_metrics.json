@@ -1,0 +1,207 @@
+{
+  "verification": "Round 4.5.1 data and RDF integrity",
+  "root": "/Users/syx/Desktop/scientific data/GBA-MKG_submission_prep/round4_1_revision/RELEASE_FINAL",
+  "python": "3.13.12",
+  "python_implementation": "CPython",
+  "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+  "rdflib": "7.6.0",
+  "observed": {
+    "contributing_sources": 18,
+    "official_open_data_datasets": 17,
+    "wikidata_sources": 1,
+    "source_records": 28122,
+    "family_sources": {
+      "DATA.GOV.HK": 5,
+      "CSDI": 5,
+      "Macao": 7,
+      "Wikidata": 1
+    },
+    "family_records": {
+      "DATA.GOV.HK": 19216,
+      "CSDI": 1251,
+      "Macao": 2021,
+      "Wikidata": 5634
+    },
+    "entity_universe_rows": 28122,
+    "label_zh": 26755,
+    "label_en": 26866,
+    "label_pt": 2119,
+    "label_yue": 1699,
+    "rights_rows": 18,
+    "rights_status_entities": {
+      "CLEARED_WITH_CONDITIONS": 22488,
+      "CLEARED": 5634
+    },
+    "candidate_pairs": 3238,
+    "annotation_pairs": 240,
+    "pair_ids_unique": 240,
+    "ab_exact_agreement": 173,
+    "ab_exact_agreement_pct": 72.08,
+    "ab_cohen_kappa": 0.6047391967,
+    "kappa_ci95_low": 0.5414,
+    "kappa_ci95_high": 0.6709,
+    "model_a_distribution": {
+      "MATCH": 115,
+      "NON_MATCH": 54,
+      "UNCERTAIN": 63,
+      "RELATED": 8
+    },
+    "model_b_distribution": {
+      "MATCH": 107,
+      "NON_MATCH": 64,
+      "RELATED": 58,
+      "UNCERTAIN": 11
+    },
+    "project_selected_distribution": {
+      "MATCH": 104,
+      "NON_MATCH": 52,
+      "UNCERTAIN": 73,
+      "RELATED": 11
+    },
+    "human_decision_distribution": {
+      "MATCH": 67,
+      "RELATED": 3,
+      "NON_MATCH": 6
+    },
+    "model_c_distribution": {
+      "UNCERTAIN": 73,
+      "RELATED": 3
+    },
+    "recorded_human_decisions": 76,
+    "human_answer_distribution": {
+      "MATCH": 67,
+      "RELATED": 3,
+      "NON_MATCH": 6
+    },
+    "language_rdf_triples": 1031033,
+    "language_triples_by_view": {
+      "zh": 476167,
+      "en": 481280,
+      "pt": 36710,
+      "yue": 36876
+    },
+    "alignment_round2_triples": 189435,
+    "owl_sameAs": 30985,
+    "skos_closeMatch": 207,
+    "skos_exactMatch_asserted": 0,
+    "reified_exactMatch_audit_records": 207,
+    "prov_o_triples": 966813,
+    "provider_agents": 18,
+    "processing_activities": 7,
+    "prov_source_records": 28122,
+    "language_views": 57439,
+    "language_views_by_view": {
+      "zh": 26755,
+      "en": 26866,
+      "yue": 1699,
+      "pt": 2119
+    },
+    "prov_canonical_ids": 28122,
+    "prov_wasDerivedFrom": 85561
+  },
+  "checks": [
+    {
+      "metric": "contributing_sources",
+      "expected": 18,
+      "observed": 18,
+      "status": "MATCH"
+    },
+    {
+      "metric": "official_open_data_datasets",
+      "expected": 17,
+      "observed": 17,
+      "status": "MATCH"
+    },
+    {
+      "metric": "wikidata_sources",
+      "expected": 1,
+      "observed": 1,
+      "status": "MATCH"
+    },
+    {
+      "metric": "source_records",
+      "expected": 28122,
+      "observed": 28122,
+      "status": "MATCH"
+    },
+    {
+      "metric": "language_views",
+      "expected": 57439,
+      "observed": 57439,
+      "status": "MATCH"
+    },
+    {
+      "metric": "language_rdf_triples",
+      "expected": 1031033,
+      "observed": 1031033,
+      "status": "MATCH"
+    },
+    {
+      "metric": "prov_o_triples",
+      "expected": 966813,
+      "observed": 966813,
+      "status": "MATCH"
+    },
+    {
+      "metric": "provider_agents",
+      "expected": 18,
+      "observed": 18,
+      "status": "MATCH"
+    },
+    {
+      "metric": "processing_activities",
+      "expected": 7,
+      "observed": 7,
+      "status": "MATCH"
+    },
+    {
+      "metric": "owl_sameAs",
+      "expected": 30985,
+      "observed": 30985,
+      "status": "MATCH"
+    },
+    {
+      "metric": "skos_closeMatch",
+      "expected": 207,
+      "observed": 207,
+      "status": "MATCH"
+    },
+    {
+      "metric": "skos_exactMatch_asserted",
+      "expected": 0,
+      "observed": 0,
+      "status": "MATCH"
+    },
+    {
+      "metric": "reified_exactMatch_audit_records",
+      "expected": 207,
+      "observed": 207,
+      "status": "MATCH"
+    },
+    {
+      "metric": "candidate_pairs",
+      "expected": 3238,
+      "observed": 3238,
+      "status": "MATCH"
+    },
+    {
+      "metric": "annotation_pairs",
+      "expected": 240,
+      "observed": 240,
+      "status": "MATCH"
+    },
+    {
+      "metric": "recorded_human_decisions",
+      "expected": 76,
+      "observed": 76,
+      "status": "MATCH"
+    },
+    {
+      "metric": "ab_exact_agreement",
+      "expected": 173,
+      "observed": 173,
+      "status": "MATCH"
+    }
+  ],
+  "all_match": true
+}

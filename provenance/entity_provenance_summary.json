@@ -1,0 +1,51 @@
+{
+  "entity_universe_rows": 29382,
+  "entities_with_source_record": 29382,
+  "source_records": 29382,
+  "source_provider_agents": 19,
+  "processing_activities": 7,
+  "language_views_linked": 58699,
+  "provenance_triples": 1003361,
+  "provenance_ttl_sha256": "b2444aaf30f613c218938d00af00d79d96ad765f84630a4dfd46fee786291017",
+  "query_results": {
+    "q1_full_entity_provenance": {
+      "status": "ok",
+      "rows": [
+        {
+          "n": "29382"
+        }
+      ]
+    },
+    "q2_language_views_with_canonical_provenance": {
+      "status": "ok",
+      "rows": [
+        {
+          "n": "58699"
+        }
+      ]
+    },
+    "q3_rights_status_counts": {
+      "status": "ok",
+      "rows": [
+        {
+          "status": "CLEARED_WITH_CONDITIONS",
+          "n": "23748"
+        },
+        {
+          "status": "CLEARED",
+          "n": "5634"
+        }
+      ]
+    },
+    "q4_provenance_granularity": {
+      "status": "ok",
+      "rows": [
+        {
+          "granularity": "source_record",
+          "n": "29382"
+        }
+      ]
+    }
+  },
+  "release_version": "v2.0"
+}

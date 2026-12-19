@@ -1,0 +1,10 @@
+PREFIX gba: <urn:gba-mkg:ontology#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+SELECT (COUNT(DISTINCT ?e) AS ?n) WHERE {
+  ?e a prov:Entity ; gba:canonicalEntityId ?id .
+  FILTER NOT EXISTS { ?e a gba:SourceRecord }
+  ?e prov:wasDerivedFrom ?src ; prov:wasGeneratedBy ?act ; prov:wasAttributedTo ?agent .
+  ?src gba:sourceId ?sid ; dcterms:source ?url ; dcterms:license ?lic ;
+       gba:retrievedDate ?date ; gba:snapshot ?snap ; gba:rightsClearanceStatus ?clear .
+}

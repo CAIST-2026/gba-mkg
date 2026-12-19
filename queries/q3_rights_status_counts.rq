@@ -1,0 +1,4 @@
+PREFIX gba: <urn:gba-mkg:ontology#>
+SELECT ?status (COUNT(DISTINCT ?src) AS ?n) WHERE {
+  ?src a gba:SourceRecord ; gba:rightsClearanceStatus ?status .
+} GROUP BY ?status ORDER BY DESC(?n)

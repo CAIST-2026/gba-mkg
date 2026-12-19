@@ -1,0 +1,21 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix gba: <urn:gba-mkg:ontology#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+gba:Round2ProvenanceShape a sh:NodeShape ;
+    sh:targetClass gba:SourceRecord ;
+    sh:property [ sh:path gba:sourceId ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path dcterms:source ; sh:minCount 1 ] ;
+    sh:property [ sh:path dcterms:license ; sh:minCount 1 ] ;
+    sh:property [ sh:path gba:retrievedDate ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path gba:rightsClearanceStatus ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path prov:wasAttributedTo ; sh:minCount 1 ] .
+
+gba:Round2CanonicalEntityShape a sh:NodeShape ;
+    sh:targetClass gba:Entity ;
+    sh:property [ sh:path gba:canonicalEntityId ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path gba:provenanceGranularity ; sh:minCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ] ;
+    sh:property [ sh:path prov:wasGeneratedBy ; sh:minCount 1 ] .
